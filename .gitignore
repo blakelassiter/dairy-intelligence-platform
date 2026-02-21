@@ -114,8 +114,8 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Seed data (generated, not committed)
-data/seed/*.csv
+# Seed data (keep committed for CI; regenerate with scripts/generate_seed_data.py)
+# data/seed/*.csv
 
 # Internal working artifacts
 docs/build/
