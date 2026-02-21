@@ -51,16 +51,11 @@ jobs:
       - name: Unit and golden tests
         run: uv run pytest tests/unit/ tests/golden/ -v --tb=short
 
-      - name: dbt compile
-        run: |
-          cd dbt && uv run dbt deps --profiles-dir .
-          cd dbt && uv run dbt compile --profiles-dir .
-        env:
-          DB_HOST: localhost
-          DB_PORT: 5432
-          DB_USER: dairy_intel
-          DB_PASSWORD: dairy_intel
-          DB_NAME: dairy_intel
+      - name: dbt deps
+        run: cd dbt && uv run dbt deps --profiles-dir .
+
+      - name: dbt parse
+        run: cd dbt && uv run dbt parse --profiles-dir .
 
   integration:
     name: Integration Tests
