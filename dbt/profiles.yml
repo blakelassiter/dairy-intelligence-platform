@@ -1,0 +1,12 @@
+dairy_intelligence:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DB_HOST', 'localhost') }}"
+      port: "{{ env_var('DB_PORT', '5432') | int }}"
+      user: "{{ env_var('DB_USER', 'dairy_intel') }}"
+      pass: "{{ env_var('DB_PASSWORD', 'dairy_intel') }}"
+      dbname: "{{ env_var('DB_NAME', 'dairy_intel') }}"
+      schema: public
+      threads: 4

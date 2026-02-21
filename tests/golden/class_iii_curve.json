@@ -1,0 +1,4202 @@
+[
+  {
+    "curve_date": "2025-11-01",
+    "interpolated_price": "19.02",
+    "days_to_delivery": 17,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2025-11-02",
+    "interpolated_price": "19.030473",
+    "days_to_delivery": 18,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-03",
+    "interpolated_price": "19.040944",
+    "days_to_delivery": 19,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-04",
+    "interpolated_price": "19.051408",
+    "days_to_delivery": 20,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-05",
+    "interpolated_price": "19.061862",
+    "days_to_delivery": 21,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-06",
+    "interpolated_price": "19.072304",
+    "days_to_delivery": 22,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-07",
+    "interpolated_price": "19.082730",
+    "days_to_delivery": 23,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-08",
+    "interpolated_price": "19.093137",
+    "days_to_delivery": 24,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-09",
+    "interpolated_price": "19.103522",
+    "days_to_delivery": 25,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-10",
+    "interpolated_price": "19.113882",
+    "days_to_delivery": 26,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-11",
+    "interpolated_price": "19.124213",
+    "days_to_delivery": 27,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-12",
+    "interpolated_price": "19.134513",
+    "days_to_delivery": 28,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-13",
+    "interpolated_price": "19.144778",
+    "days_to_delivery": 29,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-14",
+    "interpolated_price": "19.155005",
+    "days_to_delivery": 30,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-15",
+    "interpolated_price": "19.165191",
+    "days_to_delivery": 31,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-16",
+    "interpolated_price": "19.175332",
+    "days_to_delivery": 32,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-17",
+    "interpolated_price": "19.185426",
+    "days_to_delivery": 33,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-18",
+    "interpolated_price": "19.195470",
+    "days_to_delivery": 34,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-19",
+    "interpolated_price": "19.205460",
+    "days_to_delivery": 35,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-20",
+    "interpolated_price": "19.215393",
+    "days_to_delivery": 36,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-21",
+    "interpolated_price": "19.225266",
+    "days_to_delivery": 37,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-22",
+    "interpolated_price": "19.235076",
+    "days_to_delivery": 38,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-23",
+    "interpolated_price": "19.244820",
+    "days_to_delivery": 39,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-24",
+    "interpolated_price": "19.254494",
+    "days_to_delivery": 40,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-25",
+    "interpolated_price": "19.264095",
+    "days_to_delivery": 41,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-26",
+    "interpolated_price": "19.273621",
+    "days_to_delivery": 42,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-27",
+    "interpolated_price": "19.283067",
+    "days_to_delivery": 43,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-28",
+    "interpolated_price": "19.292431",
+    "days_to_delivery": 44,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-29",
+    "interpolated_price": "19.301711",
+    "days_to_delivery": 45,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-11-30",
+    "interpolated_price": "19.310901",
+    "days_to_delivery": 46,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-01",
+    "interpolated_price": "19.32",
+    "days_to_delivery": 47,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2025-12-02",
+    "interpolated_price": "19.329004",
+    "days_to_delivery": 48,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-03",
+    "interpolated_price": "19.337913",
+    "days_to_delivery": 49,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-04",
+    "interpolated_price": "19.346725",
+    "days_to_delivery": 50,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-05",
+    "interpolated_price": "19.355439",
+    "days_to_delivery": 51,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-06",
+    "interpolated_price": "19.364054",
+    "days_to_delivery": 52,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-07",
+    "interpolated_price": "19.372569",
+    "days_to_delivery": 53,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-08",
+    "interpolated_price": "19.380984",
+    "days_to_delivery": 54,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-09",
+    "interpolated_price": "19.389296",
+    "days_to_delivery": 55,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-10",
+    "interpolated_price": "19.397505",
+    "days_to_delivery": 56,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-11",
+    "interpolated_price": "19.405611",
+    "days_to_delivery": 57,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-12",
+    "interpolated_price": "19.413611",
+    "days_to_delivery": 58,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-13",
+    "interpolated_price": "19.421506",
+    "days_to_delivery": 59,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-14",
+    "interpolated_price": "19.429293",
+    "days_to_delivery": 60,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-15",
+    "interpolated_price": "19.436972",
+    "days_to_delivery": 61,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-16",
+    "interpolated_price": "19.444543",
+    "days_to_delivery": 62,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-17",
+    "interpolated_price": "19.452003",
+    "days_to_delivery": 63,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-18",
+    "interpolated_price": "19.459352",
+    "days_to_delivery": 64,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-19",
+    "interpolated_price": "19.466589",
+    "days_to_delivery": 65,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-20",
+    "interpolated_price": "19.473712",
+    "days_to_delivery": 66,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-21",
+    "interpolated_price": "19.480722",
+    "days_to_delivery": 67,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-22",
+    "interpolated_price": "19.487616",
+    "days_to_delivery": 68,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-23",
+    "interpolated_price": "19.494395",
+    "days_to_delivery": 69,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-24",
+    "interpolated_price": "19.501056",
+    "days_to_delivery": 70,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-25",
+    "interpolated_price": "19.507598",
+    "days_to_delivery": 71,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-26",
+    "interpolated_price": "19.514022",
+    "days_to_delivery": 72,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-27",
+    "interpolated_price": "19.520325",
+    "days_to_delivery": 73,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-28",
+    "interpolated_price": "19.526506",
+    "days_to_delivery": 74,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-29",
+    "interpolated_price": "19.532566",
+    "days_to_delivery": 75,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-30",
+    "interpolated_price": "19.538502",
+    "days_to_delivery": 76,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2025-12-31",
+    "interpolated_price": "19.544314",
+    "days_to_delivery": 77,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-01",
+    "interpolated_price": "19.55",
+    "days_to_delivery": 78,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-01-02",
+    "interpolated_price": "19.555560",
+    "days_to_delivery": 79,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-03",
+    "interpolated_price": "19.560990",
+    "days_to_delivery": 80,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-04",
+    "interpolated_price": "19.566289",
+    "days_to_delivery": 81,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-05",
+    "interpolated_price": "19.571453",
+    "days_to_delivery": 82,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-06",
+    "interpolated_price": "19.576479",
+    "days_to_delivery": 83,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-07",
+    "interpolated_price": "19.581366",
+    "days_to_delivery": 84,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-08",
+    "interpolated_price": "19.586109",
+    "days_to_delivery": 85,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-09",
+    "interpolated_price": "19.590707",
+    "days_to_delivery": 86,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-10",
+    "interpolated_price": "19.595157",
+    "days_to_delivery": 87,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-11",
+    "interpolated_price": "19.599456",
+    "days_to_delivery": 88,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-12",
+    "interpolated_price": "19.603601",
+    "days_to_delivery": 89,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-13",
+    "interpolated_price": "19.607590",
+    "days_to_delivery": 90,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-14",
+    "interpolated_price": "19.611419",
+    "days_to_delivery": 91,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-15",
+    "interpolated_price": "19.615086",
+    "days_to_delivery": 92,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-16",
+    "interpolated_price": "19.618589",
+    "days_to_delivery": 93,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-17",
+    "interpolated_price": "19.621924",
+    "days_to_delivery": 94,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-18",
+    "interpolated_price": "19.625089",
+    "days_to_delivery": 95,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-19",
+    "interpolated_price": "19.628081",
+    "days_to_delivery": 96,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-20",
+    "interpolated_price": "19.630898",
+    "days_to_delivery": 97,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-21",
+    "interpolated_price": "19.633536",
+    "days_to_delivery": 98,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-22",
+    "interpolated_price": "19.635993",
+    "days_to_delivery": 99,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-23",
+    "interpolated_price": "19.638266",
+    "days_to_delivery": 100,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-24",
+    "interpolated_price": "19.640352",
+    "days_to_delivery": 101,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-25",
+    "interpolated_price": "19.642250",
+    "days_to_delivery": 102,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-26",
+    "interpolated_price": "19.643955",
+    "days_to_delivery": 103,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-27",
+    "interpolated_price": "19.645465",
+    "days_to_delivery": 104,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-28",
+    "interpolated_price": "19.646778",
+    "days_to_delivery": 105,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-29",
+    "interpolated_price": "19.647891",
+    "days_to_delivery": 106,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-30",
+    "interpolated_price": "19.648801",
+    "days_to_delivery": 107,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-01-31",
+    "interpolated_price": "19.649505",
+    "days_to_delivery": 108,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-01",
+    "interpolated_price": "19.65",
+    "days_to_delivery": 109,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-02-02",
+    "interpolated_price": "19.650285",
+    "days_to_delivery": 110,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-03",
+    "interpolated_price": "19.650363",
+    "days_to_delivery": 111,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-04",
+    "interpolated_price": "19.650235",
+    "days_to_delivery": 112,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-05",
+    "interpolated_price": "19.649906",
+    "days_to_delivery": 113,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-06",
+    "interpolated_price": "19.649379",
+    "days_to_delivery": 114,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-07",
+    "interpolated_price": "19.648657",
+    "days_to_delivery": 115,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-08",
+    "interpolated_price": "19.647744",
+    "days_to_delivery": 116,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-09",
+    "interpolated_price": "19.646641",
+    "days_to_delivery": 117,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-10",
+    "interpolated_price": "19.645354",
+    "days_to_delivery": 118,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-11",
+    "interpolated_price": "19.643884",
+    "days_to_delivery": 119,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-12",
+    "interpolated_price": "19.642236",
+    "days_to_delivery": 120,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-13",
+    "interpolated_price": "19.640412",
+    "days_to_delivery": 121,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-14",
+    "interpolated_price": "19.638416",
+    "days_to_delivery": 122,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-15",
+    "interpolated_price": "19.636250",
+    "days_to_delivery": 123,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-16",
+    "interpolated_price": "19.633919",
+    "days_to_delivery": 124,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-17",
+    "interpolated_price": "19.631426",
+    "days_to_delivery": 125,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-18",
+    "interpolated_price": "19.628773",
+    "days_to_delivery": 126,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-19",
+    "interpolated_price": "19.625963",
+    "days_to_delivery": 127,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-20",
+    "interpolated_price": "19.623001",
+    "days_to_delivery": 128,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-21",
+    "interpolated_price": "19.619890",
+    "days_to_delivery": 129,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-22",
+    "interpolated_price": "19.616632",
+    "days_to_delivery": 130,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-23",
+    "interpolated_price": "19.613231",
+    "days_to_delivery": 131,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-24",
+    "interpolated_price": "19.609690",
+    "days_to_delivery": 132,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-25",
+    "interpolated_price": "19.606012",
+    "days_to_delivery": 133,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-26",
+    "interpolated_price": "19.602201",
+    "days_to_delivery": 134,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-27",
+    "interpolated_price": "19.598260",
+    "days_to_delivery": 135,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-02-28",
+    "interpolated_price": "19.594192",
+    "days_to_delivery": 136,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-01",
+    "interpolated_price": "19.59",
+    "days_to_delivery": 137,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-03-02",
+    "interpolated_price": "19.585687",
+    "days_to_delivery": 138,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-03",
+    "interpolated_price": "19.581254",
+    "days_to_delivery": 139,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-04",
+    "interpolated_price": "19.576700",
+    "days_to_delivery": 140,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-05",
+    "interpolated_price": "19.572025",
+    "days_to_delivery": 141,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-06",
+    "interpolated_price": "19.567230",
+    "days_to_delivery": 142,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-07",
+    "interpolated_price": "19.562314",
+    "days_to_delivery": 143,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-08",
+    "interpolated_price": "19.557277",
+    "days_to_delivery": 144,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-09",
+    "interpolated_price": "19.552120",
+    "days_to_delivery": 145,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-10",
+    "interpolated_price": "19.546841",
+    "days_to_delivery": 146,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-11",
+    "interpolated_price": "19.541442",
+    "days_to_delivery": 147,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-12",
+    "interpolated_price": "19.535921",
+    "days_to_delivery": 148,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-13",
+    "interpolated_price": "19.530280",
+    "days_to_delivery": 149,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-14",
+    "interpolated_price": "19.524517",
+    "days_to_delivery": 150,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-15",
+    "interpolated_price": "19.518633",
+    "days_to_delivery": 151,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-16",
+    "interpolated_price": "19.512627",
+    "days_to_delivery": 152,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-17",
+    "interpolated_price": "19.506501",
+    "days_to_delivery": 153,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-18",
+    "interpolated_price": "19.500253",
+    "days_to_delivery": 154,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-19",
+    "interpolated_price": "19.493883",
+    "days_to_delivery": 155,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-20",
+    "interpolated_price": "19.487392",
+    "days_to_delivery": 156,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-21",
+    "interpolated_price": "19.480779",
+    "days_to_delivery": 157,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-22",
+    "interpolated_price": "19.474045",
+    "days_to_delivery": 158,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-23",
+    "interpolated_price": "19.467189",
+    "days_to_delivery": 159,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-24",
+    "interpolated_price": "19.460212",
+    "days_to_delivery": 160,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-25",
+    "interpolated_price": "19.453112",
+    "days_to_delivery": 161,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-26",
+    "interpolated_price": "19.445891",
+    "days_to_delivery": 162,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-27",
+    "interpolated_price": "19.438547",
+    "days_to_delivery": 163,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-28",
+    "interpolated_price": "19.431082",
+    "days_to_delivery": 164,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-29",
+    "interpolated_price": "19.423495",
+    "days_to_delivery": 165,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-30",
+    "interpolated_price": "19.415785",
+    "days_to_delivery": 166,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-03-31",
+    "interpolated_price": "19.407954",
+    "days_to_delivery": 167,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-01",
+    "interpolated_price": "19.40",
+    "days_to_delivery": 168,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-04-02",
+    "interpolated_price": "19.391925",
+    "days_to_delivery": 169,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-03",
+    "interpolated_price": "19.383733",
+    "days_to_delivery": 170,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-04",
+    "interpolated_price": "19.375430",
+    "days_to_delivery": 171,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-05",
+    "interpolated_price": "19.367022",
+    "days_to_delivery": 172,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-06",
+    "interpolated_price": "19.358515",
+    "days_to_delivery": 173,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-07",
+    "interpolated_price": "19.349913",
+    "days_to_delivery": 174,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-08",
+    "interpolated_price": "19.341223",
+    "days_to_delivery": 175,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-09",
+    "interpolated_price": "19.332450",
+    "days_to_delivery": 176,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-10",
+    "interpolated_price": "19.323601",
+    "days_to_delivery": 177,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-11",
+    "interpolated_price": "19.314680",
+    "days_to_delivery": 178,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-12",
+    "interpolated_price": "19.305693",
+    "days_to_delivery": 179,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-13",
+    "interpolated_price": "19.296647",
+    "days_to_delivery": 180,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-14",
+    "interpolated_price": "19.287546",
+    "days_to_delivery": 181,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-15",
+    "interpolated_price": "19.278396",
+    "days_to_delivery": 182,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-16",
+    "interpolated_price": "19.269203",
+    "days_to_delivery": 183,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-17",
+    "interpolated_price": "19.259973",
+    "days_to_delivery": 184,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-18",
+    "interpolated_price": "19.250711",
+    "days_to_delivery": 185,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-19",
+    "interpolated_price": "19.241424",
+    "days_to_delivery": 186,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-20",
+    "interpolated_price": "19.232116",
+    "days_to_delivery": 187,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-21",
+    "interpolated_price": "19.222793",
+    "days_to_delivery": 188,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-22",
+    "interpolated_price": "19.213461",
+    "days_to_delivery": 189,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-23",
+    "interpolated_price": "19.204125",
+    "days_to_delivery": 190,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-24",
+    "interpolated_price": "19.194792",
+    "days_to_delivery": 191,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-25",
+    "interpolated_price": "19.185467",
+    "days_to_delivery": 192,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-26",
+    "interpolated_price": "19.176156",
+    "days_to_delivery": 193,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-27",
+    "interpolated_price": "19.166863",
+    "days_to_delivery": 194,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-28",
+    "interpolated_price": "19.157596",
+    "days_to_delivery": 195,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-29",
+    "interpolated_price": "19.148359",
+    "days_to_delivery": 196,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-04-30",
+    "interpolated_price": "19.139159",
+    "days_to_delivery": 197,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-01",
+    "interpolated_price": "19.13",
+    "days_to_delivery": 198,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-05-02",
+    "interpolated_price": "19.120888",
+    "days_to_delivery": 199,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-03",
+    "interpolated_price": "19.111824",
+    "days_to_delivery": 200,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-04",
+    "interpolated_price": "19.102807",
+    "days_to_delivery": 201,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-05",
+    "interpolated_price": "19.093838",
+    "days_to_delivery": 202,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-06",
+    "interpolated_price": "19.084917",
+    "days_to_delivery": 203,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-07",
+    "interpolated_price": "19.076044",
+    "days_to_delivery": 204,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-08",
+    "interpolated_price": "19.067219",
+    "days_to_delivery": 205,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-09",
+    "interpolated_price": "19.058442",
+    "days_to_delivery": 206,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-10",
+    "interpolated_price": "19.049713",
+    "days_to_delivery": 207,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-11",
+    "interpolated_price": "19.041032",
+    "days_to_delivery": 208,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-12",
+    "interpolated_price": "19.032399",
+    "days_to_delivery": 209,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-13",
+    "interpolated_price": "19.023815",
+    "days_to_delivery": 210,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-14",
+    "interpolated_price": "19.015280",
+    "days_to_delivery": 211,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-15",
+    "interpolated_price": "19.006792",
+    "days_to_delivery": 212,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-16",
+    "interpolated_price": "18.998354",
+    "days_to_delivery": 213,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-17",
+    "interpolated_price": "18.989964",
+    "days_to_delivery": 214,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-18",
+    "interpolated_price": "18.981623",
+    "days_to_delivery": 215,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-19",
+    "interpolated_price": "18.973330",
+    "days_to_delivery": 216,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-20",
+    "interpolated_price": "18.965086",
+    "days_to_delivery": 217,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-21",
+    "interpolated_price": "18.956892",
+    "days_to_delivery": 218,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-22",
+    "interpolated_price": "18.948746",
+    "days_to_delivery": 219,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-23",
+    "interpolated_price": "18.940649",
+    "days_to_delivery": 220,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-24",
+    "interpolated_price": "18.932602",
+    "days_to_delivery": 221,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-25",
+    "interpolated_price": "18.924604",
+    "days_to_delivery": 222,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-26",
+    "interpolated_price": "18.916655",
+    "days_to_delivery": 223,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-27",
+    "interpolated_price": "18.908755",
+    "days_to_delivery": 224,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-28",
+    "interpolated_price": "18.900905",
+    "days_to_delivery": 225,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-29",
+    "interpolated_price": "18.893104",
+    "days_to_delivery": 226,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-30",
+    "interpolated_price": "18.885353",
+    "days_to_delivery": 227,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-05-31",
+    "interpolated_price": "18.877652",
+    "days_to_delivery": 228,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-01",
+    "interpolated_price": "18.87",
+    "days_to_delivery": 229,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-06-02",
+    "interpolated_price": "18.862399",
+    "days_to_delivery": 230,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-03",
+    "interpolated_price": "18.854851",
+    "days_to_delivery": 231,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-04",
+    "interpolated_price": "18.847360",
+    "days_to_delivery": 232,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-05",
+    "interpolated_price": "18.839930",
+    "days_to_delivery": 233,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-06",
+    "interpolated_price": "18.832564",
+    "days_to_delivery": 234,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-07",
+    "interpolated_price": "18.825266",
+    "days_to_delivery": 235,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-08",
+    "interpolated_price": "18.818040",
+    "days_to_delivery": 236,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-09",
+    "interpolated_price": "18.810890",
+    "days_to_delivery": 237,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-10",
+    "interpolated_price": "18.803818",
+    "days_to_delivery": 238,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-11",
+    "interpolated_price": "18.796829",
+    "days_to_delivery": 239,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-12",
+    "interpolated_price": "18.789926",
+    "days_to_delivery": 240,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-13",
+    "interpolated_price": "18.783113",
+    "days_to_delivery": 241,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-14",
+    "interpolated_price": "18.776393",
+    "days_to_delivery": 242,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-15",
+    "interpolated_price": "18.769771",
+    "days_to_delivery": 243,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-16",
+    "interpolated_price": "18.763249",
+    "days_to_delivery": 244,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-17",
+    "interpolated_price": "18.756832",
+    "days_to_delivery": 245,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-18",
+    "interpolated_price": "18.750523",
+    "days_to_delivery": 246,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-19",
+    "interpolated_price": "18.744325",
+    "days_to_delivery": 247,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-20",
+    "interpolated_price": "18.738243",
+    "days_to_delivery": 248,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-21",
+    "interpolated_price": "18.732281",
+    "days_to_delivery": 249,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-22",
+    "interpolated_price": "18.726440",
+    "days_to_delivery": 250,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-23",
+    "interpolated_price": "18.720726",
+    "days_to_delivery": 251,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-24",
+    "interpolated_price": "18.715143",
+    "days_to_delivery": 252,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-25",
+    "interpolated_price": "18.709692",
+    "days_to_delivery": 253,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-26",
+    "interpolated_price": "18.704379",
+    "days_to_delivery": 254,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-27",
+    "interpolated_price": "18.699207",
+    "days_to_delivery": 255,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-28",
+    "interpolated_price": "18.694179",
+    "days_to_delivery": 256,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-29",
+    "interpolated_price": "18.689300",
+    "days_to_delivery": 257,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-06-30",
+    "interpolated_price": "18.684572",
+    "days_to_delivery": 258,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-01",
+    "interpolated_price": "18.68",
+    "days_to_delivery": 259,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-07-02",
+    "interpolated_price": "18.675586",
+    "days_to_delivery": 260,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-03",
+    "interpolated_price": "18.671333",
+    "days_to_delivery": 261,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-04",
+    "interpolated_price": "18.667239",
+    "days_to_delivery": 262,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-05",
+    "interpolated_price": "18.663306",
+    "days_to_delivery": 263,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-06",
+    "interpolated_price": "18.659535",
+    "days_to_delivery": 264,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-07",
+    "interpolated_price": "18.655925",
+    "days_to_delivery": 265,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-08",
+    "interpolated_price": "18.652478",
+    "days_to_delivery": 266,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-09",
+    "interpolated_price": "18.649195",
+    "days_to_delivery": 267,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-10",
+    "interpolated_price": "18.646075",
+    "days_to_delivery": 268,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-11",
+    "interpolated_price": "18.643119",
+    "days_to_delivery": 269,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-12",
+    "interpolated_price": "18.640328",
+    "days_to_delivery": 270,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-13",
+    "interpolated_price": "18.637702",
+    "days_to_delivery": 271,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-14",
+    "interpolated_price": "18.635243",
+    "days_to_delivery": 272,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-15",
+    "interpolated_price": "18.632949",
+    "days_to_delivery": 273,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-16",
+    "interpolated_price": "18.630823",
+    "days_to_delivery": 274,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-17",
+    "interpolated_price": "18.628865",
+    "days_to_delivery": 275,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-18",
+    "interpolated_price": "18.627075",
+    "days_to_delivery": 276,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-19",
+    "interpolated_price": "18.625454",
+    "days_to_delivery": 277,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-20",
+    "interpolated_price": "18.624002",
+    "days_to_delivery": 278,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-21",
+    "interpolated_price": "18.622720",
+    "days_to_delivery": 279,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-22",
+    "interpolated_price": "18.621609",
+    "days_to_delivery": 280,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-23",
+    "interpolated_price": "18.620668",
+    "days_to_delivery": 281,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-24",
+    "interpolated_price": "18.619900",
+    "days_to_delivery": 282,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-25",
+    "interpolated_price": "18.619303",
+    "days_to_delivery": 283,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-26",
+    "interpolated_price": "18.618880",
+    "days_to_delivery": 284,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-27",
+    "interpolated_price": "18.618630",
+    "days_to_delivery": 285,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-28",
+    "interpolated_price": "18.618554",
+    "days_to_delivery": 286,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-29",
+    "interpolated_price": "18.618652",
+    "days_to_delivery": 287,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-30",
+    "interpolated_price": "18.618925",
+    "days_to_delivery": 288,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-07-31",
+    "interpolated_price": "18.619375",
+    "days_to_delivery": 289,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-01",
+    "interpolated_price": "18.62",
+    "days_to_delivery": 290,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-08-02",
+    "interpolated_price": "18.620802",
+    "days_to_delivery": 291,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-03",
+    "interpolated_price": "18.621779",
+    "days_to_delivery": 292,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-04",
+    "interpolated_price": "18.622930",
+    "days_to_delivery": 293,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-05",
+    "interpolated_price": "18.624254",
+    "days_to_delivery": 294,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-06",
+    "interpolated_price": "18.625749",
+    "days_to_delivery": 295,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-07",
+    "interpolated_price": "18.627413",
+    "days_to_delivery": 296,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-08",
+    "interpolated_price": "18.629246",
+    "days_to_delivery": 297,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-09",
+    "interpolated_price": "18.631246",
+    "days_to_delivery": 298,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-10",
+    "interpolated_price": "18.633411",
+    "days_to_delivery": 299,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-11",
+    "interpolated_price": "18.635740",
+    "days_to_delivery": 300,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-12",
+    "interpolated_price": "18.638231",
+    "days_to_delivery": 301,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-13",
+    "interpolated_price": "18.640884",
+    "days_to_delivery": 302,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-14",
+    "interpolated_price": "18.643696",
+    "days_to_delivery": 303,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-15",
+    "interpolated_price": "18.646667",
+    "days_to_delivery": 304,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-16",
+    "interpolated_price": "18.649794",
+    "days_to_delivery": 305,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-17",
+    "interpolated_price": "18.653077",
+    "days_to_delivery": 306,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-18",
+    "interpolated_price": "18.656514",
+    "days_to_delivery": 307,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-19",
+    "interpolated_price": "18.660104",
+    "days_to_delivery": 308,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-20",
+    "interpolated_price": "18.663844",
+    "days_to_delivery": 309,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-21",
+    "interpolated_price": "18.667734",
+    "days_to_delivery": 310,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-22",
+    "interpolated_price": "18.671773",
+    "days_to_delivery": 311,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-23",
+    "interpolated_price": "18.675958",
+    "days_to_delivery": 312,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-24",
+    "interpolated_price": "18.680289",
+    "days_to_delivery": 313,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-25",
+    "interpolated_price": "18.684764",
+    "days_to_delivery": 314,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-26",
+    "interpolated_price": "18.689381",
+    "days_to_delivery": 315,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-27",
+    "interpolated_price": "18.694140",
+    "days_to_delivery": 316,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-28",
+    "interpolated_price": "18.699038",
+    "days_to_delivery": 317,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-29",
+    "interpolated_price": "18.704075",
+    "days_to_delivery": 318,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-30",
+    "interpolated_price": "18.709248",
+    "days_to_delivery": 319,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-08-31",
+    "interpolated_price": "18.714557",
+    "days_to_delivery": 320,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-01",
+    "interpolated_price": "18.72",
+    "days_to_delivery": 321,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-09-02",
+    "interpolated_price": "18.725576",
+    "days_to_delivery": 322,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-03",
+    "interpolated_price": "18.731283",
+    "days_to_delivery": 323,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-04",
+    "interpolated_price": "18.737120",
+    "days_to_delivery": 324,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-05",
+    "interpolated_price": "18.743087",
+    "days_to_delivery": 325,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-06",
+    "interpolated_price": "18.749182",
+    "days_to_delivery": 326,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-07",
+    "interpolated_price": "18.755404",
+    "days_to_delivery": 327,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-08",
+    "interpolated_price": "18.761752",
+    "days_to_delivery": 328,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-09",
+    "interpolated_price": "18.768225",
+    "days_to_delivery": 329,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-10",
+    "interpolated_price": "18.774821",
+    "days_to_delivery": 330,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-11",
+    "interpolated_price": "18.781541",
+    "days_to_delivery": 331,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-12",
+    "interpolated_price": "18.788382",
+    "days_to_delivery": 332,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-13",
+    "interpolated_price": "18.795343",
+    "days_to_delivery": 333,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-14",
+    "interpolated_price": "18.802424",
+    "days_to_delivery": 334,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-15",
+    "interpolated_price": "18.809623",
+    "days_to_delivery": 335,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-16",
+    "interpolated_price": "18.816939",
+    "days_to_delivery": 336,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-17",
+    "interpolated_price": "18.824372",
+    "days_to_delivery": 337,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-18",
+    "interpolated_price": "18.831919",
+    "days_to_delivery": 338,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-19",
+    "interpolated_price": "18.839581",
+    "days_to_delivery": 339,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-20",
+    "interpolated_price": "18.847355",
+    "days_to_delivery": 340,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-21",
+    "interpolated_price": "18.855240",
+    "days_to_delivery": 341,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-22",
+    "interpolated_price": "18.863237",
+    "days_to_delivery": 342,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-23",
+    "interpolated_price": "18.871343",
+    "days_to_delivery": 343,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-24",
+    "interpolated_price": "18.879557",
+    "days_to_delivery": 344,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-25",
+    "interpolated_price": "18.887879",
+    "days_to_delivery": 345,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-26",
+    "interpolated_price": "18.896307",
+    "days_to_delivery": 346,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-27",
+    "interpolated_price": "18.904839",
+    "days_to_delivery": 347,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-28",
+    "interpolated_price": "18.913476",
+    "days_to_delivery": 348,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-29",
+    "interpolated_price": "18.922216",
+    "days_to_delivery": 349,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-09-30",
+    "interpolated_price": "18.931058",
+    "days_to_delivery": 350,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-01",
+    "interpolated_price": "18.94",
+    "days_to_delivery": 351,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-10-02",
+    "interpolated_price": "18.949042",
+    "days_to_delivery": 352,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-03",
+    "interpolated_price": "18.958179",
+    "days_to_delivery": 353,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-04",
+    "interpolated_price": "18.967410",
+    "days_to_delivery": 354,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-05",
+    "interpolated_price": "18.976730",
+    "days_to_delivery": 355,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-06",
+    "interpolated_price": "18.986137",
+    "days_to_delivery": 356,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-07",
+    "interpolated_price": "18.995626",
+    "days_to_delivery": 357,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-08",
+    "interpolated_price": "19.005195",
+    "days_to_delivery": 358,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-09",
+    "interpolated_price": "19.014840",
+    "days_to_delivery": 359,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-10",
+    "interpolated_price": "19.024558",
+    "days_to_delivery": 360,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-11",
+    "interpolated_price": "19.034345",
+    "days_to_delivery": 361,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-12",
+    "interpolated_price": "19.044198",
+    "days_to_delivery": 362,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-13",
+    "interpolated_price": "19.054115",
+    "days_to_delivery": 363,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-14",
+    "interpolated_price": "19.064090",
+    "days_to_delivery": 364,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-15",
+    "interpolated_price": "19.074122",
+    "days_to_delivery": 365,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-16",
+    "interpolated_price": "19.084206",
+    "days_to_delivery": 366,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-17",
+    "interpolated_price": "19.094340",
+    "days_to_delivery": 367,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-18",
+    "interpolated_price": "19.104520",
+    "days_to_delivery": 368,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-19",
+    "interpolated_price": "19.114743",
+    "days_to_delivery": 369,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-20",
+    "interpolated_price": "19.125005",
+    "days_to_delivery": 370,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-21",
+    "interpolated_price": "19.135303",
+    "days_to_delivery": 371,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-22",
+    "interpolated_price": "19.145633",
+    "days_to_delivery": 372,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-23",
+    "interpolated_price": "19.155993",
+    "days_to_delivery": 373,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-24",
+    "interpolated_price": "19.166379",
+    "days_to_delivery": 374,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-25",
+    "interpolated_price": "19.176788",
+    "days_to_delivery": 375,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-26",
+    "interpolated_price": "19.187216",
+    "days_to_delivery": 376,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-27",
+    "interpolated_price": "19.197659",
+    "days_to_delivery": 377,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-28",
+    "interpolated_price": "19.208116",
+    "days_to_delivery": 378,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-29",
+    "interpolated_price": "19.218581",
+    "days_to_delivery": 379,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-30",
+    "interpolated_price": "19.229053",
+    "days_to_delivery": 380,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-10-31",
+    "interpolated_price": "19.239527",
+    "days_to_delivery": 381,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-01",
+    "interpolated_price": "19.25",
+    "days_to_delivery": 382,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-11-02",
+    "interpolated_price": "19.260469",
+    "days_to_delivery": 383,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-03",
+    "interpolated_price": "19.270931",
+    "days_to_delivery": 384,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-04",
+    "interpolated_price": "19.281384",
+    "days_to_delivery": 385,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-05",
+    "interpolated_price": "19.291824",
+    "days_to_delivery": 386,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-06",
+    "interpolated_price": "19.302250",
+    "days_to_delivery": 387,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-07",
+    "interpolated_price": "19.312657",
+    "days_to_delivery": 388,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-08",
+    "interpolated_price": "19.323044",
+    "days_to_delivery": 389,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-09",
+    "interpolated_price": "19.333408",
+    "days_to_delivery": 390,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-10",
+    "interpolated_price": "19.343745",
+    "days_to_delivery": 391,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-11",
+    "interpolated_price": "19.354054",
+    "days_to_delivery": 392,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-12",
+    "interpolated_price": "19.364332",
+    "days_to_delivery": 393,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-13",
+    "interpolated_price": "19.374575",
+    "days_to_delivery": 394,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-14",
+    "interpolated_price": "19.384781",
+    "days_to_delivery": 395,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-15",
+    "interpolated_price": "19.394948",
+    "days_to_delivery": 396,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-16",
+    "interpolated_price": "19.405073",
+    "days_to_delivery": 397,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-17",
+    "interpolated_price": "19.415152",
+    "days_to_delivery": 398,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-18",
+    "interpolated_price": "19.425183",
+    "days_to_delivery": 399,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-19",
+    "interpolated_price": "19.435164",
+    "days_to_delivery": 400,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-20",
+    "interpolated_price": "19.445092",
+    "days_to_delivery": 401,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-21",
+    "interpolated_price": "19.454964",
+    "days_to_delivery": 402,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-22",
+    "interpolated_price": "19.464777",
+    "days_to_delivery": 403,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-23",
+    "interpolated_price": "19.474528",
+    "days_to_delivery": 404,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-24",
+    "interpolated_price": "19.484216",
+    "days_to_delivery": 405,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-25",
+    "interpolated_price": "19.493836",
+    "days_to_delivery": 406,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-26",
+    "interpolated_price": "19.503387",
+    "days_to_delivery": 407,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-27",
+    "interpolated_price": "19.512865",
+    "days_to_delivery": 408,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-28",
+    "interpolated_price": "19.522268",
+    "days_to_delivery": 409,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-29",
+    "interpolated_price": "19.531594",
+    "days_to_delivery": 410,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-11-30",
+    "interpolated_price": "19.540838",
+    "days_to_delivery": 411,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-01",
+    "interpolated_price": "19.55",
+    "days_to_delivery": 412,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2026-12-02",
+    "interpolated_price": "19.559076",
+    "days_to_delivery": 413,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-03",
+    "interpolated_price": "19.568063",
+    "days_to_delivery": 414,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-04",
+    "interpolated_price": "19.576960",
+    "days_to_delivery": 415,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-05",
+    "interpolated_price": "19.585763",
+    "days_to_delivery": 416,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-06",
+    "interpolated_price": "19.594472",
+    "days_to_delivery": 417,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-07",
+    "interpolated_price": "19.603083",
+    "days_to_delivery": 418,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-08",
+    "interpolated_price": "19.611595",
+    "days_to_delivery": 419,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-09",
+    "interpolated_price": "19.620004",
+    "days_to_delivery": 420,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-10",
+    "interpolated_price": "19.628309",
+    "days_to_delivery": 421,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-11",
+    "interpolated_price": "19.636507",
+    "days_to_delivery": 422,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-12",
+    "interpolated_price": "19.644597",
+    "days_to_delivery": 423,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-13",
+    "interpolated_price": "19.652575",
+    "days_to_delivery": 424,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-14",
+    "interpolated_price": "19.660440",
+    "days_to_delivery": 425,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-15",
+    "interpolated_price": "19.668190",
+    "days_to_delivery": 426,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-16",
+    "interpolated_price": "19.675821",
+    "days_to_delivery": 427,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-17",
+    "interpolated_price": "19.683332",
+    "days_to_delivery": 428,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-18",
+    "interpolated_price": "19.690720",
+    "days_to_delivery": 429,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-19",
+    "interpolated_price": "19.697983",
+    "days_to_delivery": 430,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-20",
+    "interpolated_price": "19.705119",
+    "days_to_delivery": 431,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-21",
+    "interpolated_price": "19.712126",
+    "days_to_delivery": 432,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-22",
+    "interpolated_price": "19.719001",
+    "days_to_delivery": 433,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-23",
+    "interpolated_price": "19.725742",
+    "days_to_delivery": 434,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-24",
+    "interpolated_price": "19.732346",
+    "days_to_delivery": 435,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-25",
+    "interpolated_price": "19.738812",
+    "days_to_delivery": 436,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-26",
+    "interpolated_price": "19.745137",
+    "days_to_delivery": 437,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-27",
+    "interpolated_price": "19.751319",
+    "days_to_delivery": 438,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-28",
+    "interpolated_price": "19.757355",
+    "days_to_delivery": 439,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-29",
+    "interpolated_price": "19.763244",
+    "days_to_delivery": 440,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-30",
+    "interpolated_price": "19.768982",
+    "days_to_delivery": 441,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2026-12-31",
+    "interpolated_price": "19.774568",
+    "days_to_delivery": 442,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-01",
+    "interpolated_price": "19.78",
+    "days_to_delivery": 443,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-01-02",
+    "interpolated_price": "19.785275",
+    "days_to_delivery": 444,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-03",
+    "interpolated_price": "19.790393",
+    "days_to_delivery": 445,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-04",
+    "interpolated_price": "19.795354",
+    "days_to_delivery": 446,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-05",
+    "interpolated_price": "19.800157",
+    "days_to_delivery": 447,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-06",
+    "interpolated_price": "19.804804",
+    "days_to_delivery": 448,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-07",
+    "interpolated_price": "19.809292",
+    "days_to_delivery": 449,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-08",
+    "interpolated_price": "19.813624",
+    "days_to_delivery": 450,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-09",
+    "interpolated_price": "19.817797",
+    "days_to_delivery": 451,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-10",
+    "interpolated_price": "19.821813",
+    "days_to_delivery": 452,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-11",
+    "interpolated_price": "19.825670",
+    "days_to_delivery": 453,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-12",
+    "interpolated_price": "19.829370",
+    "days_to_delivery": 454,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-13",
+    "interpolated_price": "19.832912",
+    "days_to_delivery": 455,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-14",
+    "interpolated_price": "19.836295",
+    "days_to_delivery": 456,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-15",
+    "interpolated_price": "19.839520",
+    "days_to_delivery": 457,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-16",
+    "interpolated_price": "19.842586",
+    "days_to_delivery": 458,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-17",
+    "interpolated_price": "19.845494",
+    "days_to_delivery": 459,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-18",
+    "interpolated_price": "19.848243",
+    "days_to_delivery": 460,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-19",
+    "interpolated_price": "19.850833",
+    "days_to_delivery": 461,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-20",
+    "interpolated_price": "19.853264",
+    "days_to_delivery": 462,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-21",
+    "interpolated_price": "19.855536",
+    "days_to_delivery": 463,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-22",
+    "interpolated_price": "19.857649",
+    "days_to_delivery": 464,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-23",
+    "interpolated_price": "19.859603",
+    "days_to_delivery": 465,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-24",
+    "interpolated_price": "19.861397",
+    "days_to_delivery": 466,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-25",
+    "interpolated_price": "19.863032",
+    "days_to_delivery": 467,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-26",
+    "interpolated_price": "19.864507",
+    "days_to_delivery": 468,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-27",
+    "interpolated_price": "19.865823",
+    "days_to_delivery": 469,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-28",
+    "interpolated_price": "19.866978",
+    "days_to_delivery": 470,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-29",
+    "interpolated_price": "19.867974",
+    "days_to_delivery": 471,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-30",
+    "interpolated_price": "19.868810",
+    "days_to_delivery": 472,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-01-31",
+    "interpolated_price": "19.869485",
+    "days_to_delivery": 473,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-01",
+    "interpolated_price": "19.87",
+    "days_to_delivery": 474,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-02-02",
+    "interpolated_price": "19.870355",
+    "days_to_delivery": 475,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-03",
+    "interpolated_price": "19.870549",
+    "days_to_delivery": 476,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-04",
+    "interpolated_price": "19.870584",
+    "days_to_delivery": 477,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-05",
+    "interpolated_price": "19.870458",
+    "days_to_delivery": 478,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-06",
+    "interpolated_price": "19.870173",
+    "days_to_delivery": 479,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-07",
+    "interpolated_price": "19.869728",
+    "days_to_delivery": 480,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-08",
+    "interpolated_price": "19.869125",
+    "days_to_delivery": 481,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-09",
+    "interpolated_price": "19.868362",
+    "days_to_delivery": 482,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-10",
+    "interpolated_price": "19.867440",
+    "days_to_delivery": 483,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-11",
+    "interpolated_price": "19.866360",
+    "days_to_delivery": 484,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-12",
+    "interpolated_price": "19.865121",
+    "days_to_delivery": 485,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-13",
+    "interpolated_price": "19.863724",
+    "days_to_delivery": 486,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-14",
+    "interpolated_price": "19.862168",
+    "days_to_delivery": 487,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-15",
+    "interpolated_price": "19.860455",
+    "days_to_delivery": 488,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-16",
+    "interpolated_price": "19.858584",
+    "days_to_delivery": 489,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-17",
+    "interpolated_price": "19.856556",
+    "days_to_delivery": 490,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-18",
+    "interpolated_price": "19.854370",
+    "days_to_delivery": 491,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-19",
+    "interpolated_price": "19.852028",
+    "days_to_delivery": 492,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-20",
+    "interpolated_price": "19.849528",
+    "days_to_delivery": 493,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-21",
+    "interpolated_price": "19.846871",
+    "days_to_delivery": 494,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-22",
+    "interpolated_price": "19.844058",
+    "days_to_delivery": 495,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-23",
+    "interpolated_price": "19.841089",
+    "days_to_delivery": 496,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-24",
+    "interpolated_price": "19.837963",
+    "days_to_delivery": 497,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-25",
+    "interpolated_price": "19.834682",
+    "days_to_delivery": 498,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-26",
+    "interpolated_price": "19.831245",
+    "days_to_delivery": 499,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-27",
+    "interpolated_price": "19.827652",
+    "days_to_delivery": 500,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-02-28",
+    "interpolated_price": "19.823903",
+    "days_to_delivery": 501,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-01",
+    "interpolated_price": "19.82",
+    "days_to_delivery": 502,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-03-02",
+    "interpolated_price": "19.815942",
+    "days_to_delivery": 503,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-03",
+    "interpolated_price": "19.811730",
+    "days_to_delivery": 504,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-04",
+    "interpolated_price": "19.807367",
+    "days_to_delivery": 505,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-05",
+    "interpolated_price": "19.802853",
+    "days_to_delivery": 506,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-06",
+    "interpolated_price": "19.798191",
+    "days_to_delivery": 507,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-07",
+    "interpolated_price": "19.793382",
+    "days_to_delivery": 508,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-08",
+    "interpolated_price": "19.788427",
+    "days_to_delivery": 509,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-09",
+    "interpolated_price": "19.783328",
+    "days_to_delivery": 510,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-10",
+    "interpolated_price": "19.778087",
+    "days_to_delivery": 511,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-11",
+    "interpolated_price": "19.772705",
+    "days_to_delivery": 512,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-12",
+    "interpolated_price": "19.767185",
+    "days_to_delivery": 513,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-13",
+    "interpolated_price": "19.761526",
+    "days_to_delivery": 514,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-14",
+    "interpolated_price": "19.755732",
+    "days_to_delivery": 515,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-15",
+    "interpolated_price": "19.749804",
+    "days_to_delivery": 516,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-16",
+    "interpolated_price": "19.743742",
+    "days_to_delivery": 517,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-17",
+    "interpolated_price": "19.737550",
+    "days_to_delivery": 518,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-18",
+    "interpolated_price": "19.731227",
+    "days_to_delivery": 519,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-19",
+    "interpolated_price": "19.724777",
+    "days_to_delivery": 520,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-20",
+    "interpolated_price": "19.718201",
+    "days_to_delivery": 521,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-21",
+    "interpolated_price": "19.711499",
+    "days_to_delivery": 522,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-22",
+    "interpolated_price": "19.704675",
+    "days_to_delivery": 523,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-23",
+    "interpolated_price": "19.697729",
+    "days_to_delivery": 524,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-24",
+    "interpolated_price": "19.690662",
+    "days_to_delivery": 525,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-25",
+    "interpolated_price": "19.683477",
+    "days_to_delivery": 526,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-26",
+    "interpolated_price": "19.676176",
+    "days_to_delivery": 527,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-27",
+    "interpolated_price": "19.668759",
+    "days_to_delivery": 528,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-28",
+    "interpolated_price": "19.661228",
+    "days_to_delivery": 529,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-29",
+    "interpolated_price": "19.653585",
+    "days_to_delivery": 530,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-30",
+    "interpolated_price": "19.645832",
+    "days_to_delivery": 531,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-03-31",
+    "interpolated_price": "19.637970",
+    "days_to_delivery": 532,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-01",
+    "interpolated_price": "19.63",
+    "days_to_delivery": 533,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-04-02",
+    "interpolated_price": "19.621925",
+    "days_to_delivery": 534,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-03",
+    "interpolated_price": "19.613748",
+    "days_to_delivery": 535,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-04",
+    "interpolated_price": "19.605474",
+    "days_to_delivery": 536,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-05",
+    "interpolated_price": "19.597106",
+    "days_to_delivery": 537,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-06",
+    "interpolated_price": "19.588648",
+    "days_to_delivery": 538,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-07",
+    "interpolated_price": "19.580106",
+    "days_to_delivery": 539,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-08",
+    "interpolated_price": "19.571481",
+    "days_to_delivery": 540,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-09",
+    "interpolated_price": "19.562780",
+    "days_to_delivery": 541,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-10",
+    "interpolated_price": "19.554005",
+    "days_to_delivery": 542,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-11",
+    "interpolated_price": "19.545161",
+    "days_to_delivery": 543,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-12",
+    "interpolated_price": "19.536251",
+    "days_to_delivery": 544,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-13",
+    "interpolated_price": "19.527281",
+    "days_to_delivery": 545,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-14",
+    "interpolated_price": "19.518253",
+    "days_to_delivery": 546,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-15",
+    "interpolated_price": "19.509173",
+    "days_to_delivery": 547,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-16",
+    "interpolated_price": "19.500044",
+    "days_to_delivery": 548,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-17",
+    "interpolated_price": "19.490870",
+    "days_to_delivery": 549,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-18",
+    "interpolated_price": "19.481655",
+    "days_to_delivery": 550,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-19",
+    "interpolated_price": "19.472403",
+    "days_to_delivery": 551,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-20",
+    "interpolated_price": "19.463119",
+    "days_to_delivery": 552,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-21",
+    "interpolated_price": "19.453806",
+    "days_to_delivery": 553,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-22",
+    "interpolated_price": "19.444469",
+    "days_to_delivery": 554,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-23",
+    "interpolated_price": "19.435111",
+    "days_to_delivery": 555,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-24",
+    "interpolated_price": "19.425737",
+    "days_to_delivery": 556,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-25",
+    "interpolated_price": "19.416351",
+    "days_to_delivery": 557,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-26",
+    "interpolated_price": "19.406956",
+    "days_to_delivery": 558,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-27",
+    "interpolated_price": "19.397557",
+    "days_to_delivery": 559,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-28",
+    "interpolated_price": "19.388158",
+    "days_to_delivery": 560,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-29",
+    "interpolated_price": "19.378762",
+    "days_to_delivery": 561,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-04-30",
+    "interpolated_price": "19.369375",
+    "days_to_delivery": 562,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-01",
+    "interpolated_price": "19.36",
+    "days_to_delivery": 563,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-05-02",
+    "interpolated_price": "19.350641",
+    "days_to_delivery": 564,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-03",
+    "interpolated_price": "19.341300",
+    "days_to_delivery": 565,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-04",
+    "interpolated_price": "19.331980",
+    "days_to_delivery": 566,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-05",
+    "interpolated_price": "19.322685",
+    "days_to_delivery": 567,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-06",
+    "interpolated_price": "19.313415",
+    "days_to_delivery": 568,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-07",
+    "interpolated_price": "19.304175",
+    "days_to_delivery": 569,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-08",
+    "interpolated_price": "19.294965",
+    "days_to_delivery": 570,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-09",
+    "interpolated_price": "19.285790",
+    "days_to_delivery": 571,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-10",
+    "interpolated_price": "19.276652",
+    "days_to_delivery": 572,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-11",
+    "interpolated_price": "19.267552",
+    "days_to_delivery": 573,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-12",
+    "interpolated_price": "19.258494",
+    "days_to_delivery": 574,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-13",
+    "interpolated_price": "19.249480",
+    "days_to_delivery": 575,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-14",
+    "interpolated_price": "19.240513",
+    "days_to_delivery": 576,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-15",
+    "interpolated_price": "19.231595",
+    "days_to_delivery": 577,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-16",
+    "interpolated_price": "19.222729",
+    "days_to_delivery": 578,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-17",
+    "interpolated_price": "19.213917",
+    "days_to_delivery": 579,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-18",
+    "interpolated_price": "19.205162",
+    "days_to_delivery": 580,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-19",
+    "interpolated_price": "19.196467",
+    "days_to_delivery": 581,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-20",
+    "interpolated_price": "19.187834",
+    "days_to_delivery": 582,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-21",
+    "interpolated_price": "19.179265",
+    "days_to_delivery": 583,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-22",
+    "interpolated_price": "19.170763",
+    "days_to_delivery": 584,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-23",
+    "interpolated_price": "19.162331",
+    "days_to_delivery": 585,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-24",
+    "interpolated_price": "19.153972",
+    "days_to_delivery": 586,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-25",
+    "interpolated_price": "19.145687",
+    "days_to_delivery": 587,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-26",
+    "interpolated_price": "19.137479",
+    "days_to_delivery": 588,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-27",
+    "interpolated_price": "19.129351",
+    "days_to_delivery": 589,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-28",
+    "interpolated_price": "19.121306",
+    "days_to_delivery": 590,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-29",
+    "interpolated_price": "19.113346",
+    "days_to_delivery": 591,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-30",
+    "interpolated_price": "19.105473",
+    "days_to_delivery": 592,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-05-31",
+    "interpolated_price": "19.097690",
+    "days_to_delivery": 593,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-01",
+    "interpolated_price": "19.09",
+    "days_to_delivery": 594,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-06-02",
+    "interpolated_price": "19.082405",
+    "days_to_delivery": 595,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-03",
+    "interpolated_price": "19.074906",
+    "days_to_delivery": 596,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-04",
+    "interpolated_price": "19.067506",
+    "days_to_delivery": 597,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-05",
+    "interpolated_price": "19.060205",
+    "days_to_delivery": 598,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-06",
+    "interpolated_price": "19.053005",
+    "days_to_delivery": 599,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-07",
+    "interpolated_price": "19.045907",
+    "days_to_delivery": 600,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-08",
+    "interpolated_price": "19.038913",
+    "days_to_delivery": 601,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-09",
+    "interpolated_price": "19.032025",
+    "days_to_delivery": 602,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-10",
+    "interpolated_price": "19.025243",
+    "days_to_delivery": 603,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-11",
+    "interpolated_price": "19.018569",
+    "days_to_delivery": 604,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-12",
+    "interpolated_price": "19.012004",
+    "days_to_delivery": 605,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-13",
+    "interpolated_price": "19.005551",
+    "days_to_delivery": 606,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-14",
+    "interpolated_price": "18.999210",
+    "days_to_delivery": 607,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-15",
+    "interpolated_price": "18.992983",
+    "days_to_delivery": 608,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-16",
+    "interpolated_price": "18.986871",
+    "days_to_delivery": 609,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-17",
+    "interpolated_price": "18.980875",
+    "days_to_delivery": 610,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-18",
+    "interpolated_price": "18.974998",
+    "days_to_delivery": 611,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-19",
+    "interpolated_price": "18.969241",
+    "days_to_delivery": 612,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-20",
+    "interpolated_price": "18.963604",
+    "days_to_delivery": 613,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-21",
+    "interpolated_price": "18.958090",
+    "days_to_delivery": 614,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-22",
+    "interpolated_price": "18.952700",
+    "days_to_delivery": 615,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-23",
+    "interpolated_price": "18.947435",
+    "days_to_delivery": 616,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-24",
+    "interpolated_price": "18.942297",
+    "days_to_delivery": 617,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-25",
+    "interpolated_price": "18.937287",
+    "days_to_delivery": 618,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-26",
+    "interpolated_price": "18.932407",
+    "days_to_delivery": 619,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-27",
+    "interpolated_price": "18.927658",
+    "days_to_delivery": 620,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-28",
+    "interpolated_price": "18.923041",
+    "days_to_delivery": 621,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-29",
+    "interpolated_price": "18.918558",
+    "days_to_delivery": 622,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-06-30",
+    "interpolated_price": "18.914211",
+    "days_to_delivery": 623,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-01",
+    "interpolated_price": "18.91",
+    "days_to_delivery": 624,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-07-02",
+    "interpolated_price": "18.905927",
+    "days_to_delivery": 625,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-03",
+    "interpolated_price": "18.901993",
+    "days_to_delivery": 626,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-04",
+    "interpolated_price": "18.898198",
+    "days_to_delivery": 627,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-05",
+    "interpolated_price": "18.894543",
+    "days_to_delivery": 628,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-06",
+    "interpolated_price": "18.891027",
+    "days_to_delivery": 629,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-07",
+    "interpolated_price": "18.887652",
+    "days_to_delivery": 630,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-08",
+    "interpolated_price": "18.884417",
+    "days_to_delivery": 631,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-09",
+    "interpolated_price": "18.881323",
+    "days_to_delivery": 632,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-10",
+    "interpolated_price": "18.878370",
+    "days_to_delivery": 633,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-11",
+    "interpolated_price": "18.875560",
+    "days_to_delivery": 634,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-12",
+    "interpolated_price": "18.872891",
+    "days_to_delivery": 635,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-13",
+    "interpolated_price": "18.870365",
+    "days_to_delivery": 636,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-14",
+    "interpolated_price": "18.867983",
+    "days_to_delivery": 637,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-15",
+    "interpolated_price": "18.865743",
+    "days_to_delivery": 638,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-16",
+    "interpolated_price": "18.863648",
+    "days_to_delivery": 639,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-17",
+    "interpolated_price": "18.861696",
+    "days_to_delivery": 640,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-18",
+    "interpolated_price": "18.859889",
+    "days_to_delivery": 641,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-19",
+    "interpolated_price": "18.858228",
+    "days_to_delivery": 642,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-20",
+    "interpolated_price": "18.856711",
+    "days_to_delivery": 643,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-21",
+    "interpolated_price": "18.855341",
+    "days_to_delivery": 644,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-22",
+    "interpolated_price": "18.854116",
+    "days_to_delivery": 645,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-23",
+    "interpolated_price": "18.853038",
+    "days_to_delivery": 646,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-24",
+    "interpolated_price": "18.852107",
+    "days_to_delivery": 647,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-25",
+    "interpolated_price": "18.851324",
+    "days_to_delivery": 648,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-26",
+    "interpolated_price": "18.850688",
+    "days_to_delivery": 649,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-27",
+    "interpolated_price": "18.850201",
+    "days_to_delivery": 650,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-28",
+    "interpolated_price": "18.849862",
+    "days_to_delivery": 651,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-29",
+    "interpolated_price": "18.849672",
+    "days_to_delivery": 652,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-30",
+    "interpolated_price": "18.849631",
+    "days_to_delivery": 653,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-07-31",
+    "interpolated_price": "18.849741",
+    "days_to_delivery": 654,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-01",
+    "interpolated_price": "18.85",
+    "days_to_delivery": 655,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-08-02",
+    "interpolated_price": "18.850410",
+    "days_to_delivery": 656,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-03",
+    "interpolated_price": "18.850972",
+    "days_to_delivery": 657,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-04",
+    "interpolated_price": "18.851688",
+    "days_to_delivery": 658,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-05",
+    "interpolated_price": "18.852559",
+    "days_to_delivery": 659,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-06",
+    "interpolated_price": "18.853586",
+    "days_to_delivery": 660,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-07",
+    "interpolated_price": "18.854771",
+    "days_to_delivery": 661,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-08",
+    "interpolated_price": "18.856115",
+    "days_to_delivery": 662,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-09",
+    "interpolated_price": "18.857620",
+    "days_to_delivery": 663,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-10",
+    "interpolated_price": "18.859288",
+    "days_to_delivery": 664,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-11",
+    "interpolated_price": "18.861119",
+    "days_to_delivery": 665,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-12",
+    "interpolated_price": "18.863115",
+    "days_to_delivery": 666,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-13",
+    "interpolated_price": "18.865279",
+    "days_to_delivery": 667,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-14",
+    "interpolated_price": "18.867610",
+    "days_to_delivery": 668,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-15",
+    "interpolated_price": "18.870111",
+    "days_to_delivery": 669,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-16",
+    "interpolated_price": "18.872783",
+    "days_to_delivery": 670,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-17",
+    "interpolated_price": "18.875628",
+    "days_to_delivery": 671,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-18",
+    "interpolated_price": "18.878646",
+    "days_to_delivery": 672,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-19",
+    "interpolated_price": "18.881840",
+    "days_to_delivery": 673,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-20",
+    "interpolated_price": "18.885211",
+    "days_to_delivery": 674,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-21",
+    "interpolated_price": "18.888761",
+    "days_to_delivery": 675,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-22",
+    "interpolated_price": "18.892490",
+    "days_to_delivery": 676,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-23",
+    "interpolated_price": "18.896401",
+    "days_to_delivery": 677,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-24",
+    "interpolated_price": "18.900494",
+    "days_to_delivery": 678,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-25",
+    "interpolated_price": "18.904772",
+    "days_to_delivery": 679,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-26",
+    "interpolated_price": "18.909236",
+    "days_to_delivery": 680,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-27",
+    "interpolated_price": "18.913887",
+    "days_to_delivery": 681,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-28",
+    "interpolated_price": "18.918726",
+    "days_to_delivery": 682,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-29",
+    "interpolated_price": "18.923756",
+    "days_to_delivery": 683,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-30",
+    "interpolated_price": "18.928977",
+    "days_to_delivery": 684,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-08-31",
+    "interpolated_price": "18.934391",
+    "days_to_delivery": 685,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-01",
+    "interpolated_price": "18.94",
+    "days_to_delivery": 686,
+    "is_knot_point": true
+  },
+  {
+    "curve_date": "2027-09-02",
+    "interpolated_price": "18.945804",
+    "days_to_delivery": 687,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-03",
+    "interpolated_price": "18.951796",
+    "days_to_delivery": 688,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-04",
+    "interpolated_price": "18.957972",
+    "days_to_delivery": 689,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-05",
+    "interpolated_price": "18.964325",
+    "days_to_delivery": 690,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-06",
+    "interpolated_price": "18.970847",
+    "days_to_delivery": 691,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-07",
+    "interpolated_price": "18.977532",
+    "days_to_delivery": 692,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-08",
+    "interpolated_price": "18.984375",
+    "days_to_delivery": 693,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-09",
+    "interpolated_price": "18.991367",
+    "days_to_delivery": 694,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-10",
+    "interpolated_price": "18.998504",
+    "days_to_delivery": 695,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-11",
+    "interpolated_price": "19.005777",
+    "days_to_delivery": 696,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-12",
+    "interpolated_price": "19.013182",
+    "days_to_delivery": 697,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-13",
+    "interpolated_price": "19.020710",
+    "days_to_delivery": 698,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-14",
+    "interpolated_price": "19.028356",
+    "days_to_delivery": 699,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-15",
+    "interpolated_price": "19.036113",
+    "days_to_delivery": 700,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-16",
+    "interpolated_price": "19.043975",
+    "days_to_delivery": 701,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-17",
+    "interpolated_price": "19.051934",
+    "days_to_delivery": 702,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-18",
+    "interpolated_price": "19.059985",
+    "days_to_delivery": 703,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-19",
+    "interpolated_price": "19.068121",
+    "days_to_delivery": 704,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-20",
+    "interpolated_price": "19.076336",
+    "days_to_delivery": 705,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-21",
+    "interpolated_price": "19.084622",
+    "days_to_delivery": 706,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-22",
+    "interpolated_price": "19.092973",
+    "days_to_delivery": 707,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-23",
+    "interpolated_price": "19.101384",
+    "days_to_delivery": 708,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-24",
+    "interpolated_price": "19.109847",
+    "days_to_delivery": 709,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-25",
+    "interpolated_price": "19.118355",
+    "days_to_delivery": 710,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-26",
+    "interpolated_price": "19.126903",
+    "days_to_delivery": 711,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-27",
+    "interpolated_price": "19.135483",
+    "days_to_delivery": 712,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-28",
+    "interpolated_price": "19.144089",
+    "days_to_delivery": 713,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-29",
+    "interpolated_price": "19.152715",
+    "days_to_delivery": 714,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-09-30",
+    "interpolated_price": "19.161354",
+    "days_to_delivery": 715,
+    "is_knot_point": false
+  },
+  {
+    "curve_date": "2027-10-01",
+    "interpolated_price": "19.17",
+    "days_to_delivery": 716,
+    "is_knot_point": true
+  }
+]

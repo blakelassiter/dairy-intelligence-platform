@@ -1,0 +1,290 @@
+version: 2
+
+models:
+  - name: crush_margins
+    description: "Milk crush margin: value of cheese + whey output minus milk input cost"
+    columns:
+      - name: settlement_date
+        description: "Date of the settlement prices used"
+        tests:
+          - not_null
+      - name: contract_month
+        description: "Contract delivery month"
+        tests:
+          - not_null
+      - name: crush_margin
+        description: "Net crush margin = (cheese*yield + whey*yield) - milk"
+        tests:
+          - not_null
+      - name: milk_price_cwt
+        description: "Class III Milk price in $/cwt"
+        tests:
+          - not_null
+      - name: cheese_price_lb
+        description: "Cash-Settled Cheese price in $/lb"
+        tests:
+          - not_null
+      - name: whey_price_lb
+        description: "Dry Whey price in $/lb"
+        tests:
+          - not_null
+      - name: cheese_yield
+        description: "Lbs cheese per cwt milk (USDA standard = 10.0)"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['10.0']
+      - name: whey_yield
+        description: "Lbs dry whey per cwt milk (USDA standard = 5.8)"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['5.8']
+
+  - name: basis_calculations
+    description: "Real spot-vs-futures basis using NDPSR dairy spot prices and FMMO class prices vs CME front-month settlements"
+    columns:
+      - name: commodity_symbol
+        description: "CME product symbol"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['CB', 'BLK', 'CSC', 'DY', 'GNF', 'DC', 'GDK']
+      - name: settlement_date
+        description: "NDPSR report date used for the basis calculation"
+        tests:
+          - not_null
+      - name: front_month_contract
+        description: "Front-month futures contract matched to the report date"
+        tests:
+          - not_null
+      - name: spot_proxy_price
+        description: "NDPSR-reported spot price in $/lb"
+        tests:
+          - not_null
+      - name: basis
+        description: "Spot minus futures spread (NDPSR spot - CME front-month)"
+      - name: basis_30d_avg
+        description: "Rolling 12-period average of the basis"
+      - name: basis_30d_std
+        description: "Rolling 12-period standard deviation of the basis"
+
+  - name: curve_seasonality
+    description: "Current prices compared to historical averages by calendar month"
+    columns:
+      - name: commodity_symbol
+        description: "CME product symbol"
+        tests:
+          - not_null
+      - name: settlement_date
+        description: "Date of the settlement"
+        tests:
+          - not_null
+      - name: contract_month
+        description: "Contract delivery month"
+        tests:
+          - not_null
+      - name: current_price
+        description: "Current settlement price"
+        tests:
+          - not_null
+      - name: historical_avg_price
+        description: "Historical average for this calendar month"
+        tests:
+          - not_null
+
+  - name: feed_cost_index
+    description: "Composite dairy feed cost index combining corn and soybean meal prices per cow per month"
+    columns:
+      - name: observation_date
+        description: "Date of the observation"
+        tests:
+          - not_null
+          - unique
+      - name: corn_per_bushel
+        description: "Corn price in $/bushel (derived from IMF global price)"
+        tests:
+          - not_null
+      - name: meal_per_short_ton
+        description: "Soybean meal price in $/short ton (derived from IMF global price)"
+        tests:
+          - not_null
+      - name: monthly_feed_cost_per_cow
+        description: "Estimated monthly feed cost per dairy cow in USD"
+        tests:
+          - not_null
+      - name: cost_regime
+        description: "Feed cost regime: elevated, normal or depressed relative to trailing 12-month average"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['elevated', 'normal', 'depressed']
+
+  - name: cold_storage_analysis
+    description: "Cold storage inventory analysis with MoM, YoY, seasonal deviation and trend detection"
+    columns:
+      - name: commodity_desc
+        description: "Commodity name (BUTTER, CHEESE - AMERICAN TYPE, etc.)"
+        tests:
+          - not_null
+      - name: report_date
+        description: "First day of the report month"
+        tests:
+          - not_null
+      - name: stocks_lbs
+        description: "Inventory level in pounds"
+        tests:
+          - not_null
+      - name: trend
+        description: "Inventory trend: building (3+ months increasing), drawing (3+ months decreasing) or stable"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['building', 'drawing', 'stable']
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - commodity_desc
+              - report_date
+
+  - name: anomaly_flags
+    description: "Settlement prices flagged for significant deviation from 30-day rolling stats"
+    columns:
+      - name: commodity_symbol
+        description: "CME product symbol"
+        tests:
+          - not_null
+      - name: settlement_date
+        description: "Date of the settlement"
+        tests:
+          - not_null
+      - name: contract_month
+        description: "Contract delivery month"
+        tests:
+          - not_null
+      - name: settlement_price
+        description: "The actual settlement price"
+        tests:
+          - not_null
+      - name: is_anomaly
+        description: "True if |price - rolling_avg| > 2 * rolling_std"
+        tests:
+          - not_null
+
+  - name: cross_market_correlations
+    description: "Pearson correlations at lag offsets 0-4 months between market indicators and dairy futures prices"
+    columns:
+      - name: relationship
+        description: "Indicator-to-futures relationship identifier"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - 'corn_price_vs_class_iii'
+                  - 'soybean_meal_vs_class_iii'
+                  - 'feed_cost_index_vs_class_iii'
+                  - 'cheese_inventory_vs_cheese_futures'
+                  - 'butter_inventory_vs_butter_futures'
+                  - 'ndpsr_cheese_spot_vs_cheese_futures'
+      - name: lag_offset
+        description: "Number of months the indicator leads the futures price (0-4)"
+        tests:
+          - not_null
+      - name: correlation
+        description: "Pearson correlation coefficient between indicator and futures at this lag"
+        tests:
+          - not_null
+      - name: sample_size
+        description: "Number of monthly observations used in the correlation calculation"
+        tests:
+          - not_null
+      - name: is_optimal_lag
+        description: "True if this lag has the strongest absolute correlation for the relationship"
+        tests:
+          - not_null
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - relationship
+              - lag_offset
+
+  - name: cot_analysis
+    description: "CFTC COT positioning analysis with contrarian signal detection for dairy futures"
+    columns:
+      - name: report_date
+        description: "Latest report date for this commodity"
+        tests:
+          - not_null
+      - name: cme_symbol
+        description: "CME product symbol"
+        tests:
+          - not_null
+          - unique
+      - name: managed_money_net_pctile
+        description: "Managed money net position percentile (0-100)"
+        tests:
+          - not_null
+      - name: contrarian_signal
+        description: "True when managed money and commercials are at opposite extremes"
+        tests:
+          - not_null
+      - name: directional_bias
+        description: "Contrarian directional bias: bullish, bearish or neutral"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['bullish', 'bearish', 'neutral']
+      - name: intelligence_summary
+        description: "Plain-English positioning assessment"
+        tests:
+          - not_null
+
+  - name: market_drivers
+    description: "Plain-English market driver intelligence from cross-market correlations and current indicator values"
+    columns:
+      - name: driver
+        description: "Human-readable driver name"
+        tests:
+          - not_null
+      - name: affected_instrument
+        description: "CME commodity symbol affected by this driver"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['DC', 'CSC', 'CB', 'GDK', 'GNF', 'DY']
+      - name: lead_months
+        description: "Optimal lag in months at which the indicator leads the futures price"
+        tests:
+          - not_null
+      - name: correlation
+        description: "Pearson correlation at the optimal lag"
+        tests:
+          - not_null
+      - name: sample_size
+        description: "Number of observations behind the correlation"
+        tests:
+          - not_null
+      - name: indicator_trend_pct
+        description: "Current MoM change percentage of the indicator"
+        tests:
+          - not_null
+      - name: directional_bias
+        description: "Implied directional bias: bullish, bearish or neutral"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['bullish', 'bearish', 'neutral']
+      - name: intelligence_summary
+        description: "Plain-English summary of the correlation, trend and implication"
+        tests:
+          - not_null

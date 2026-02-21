@@ -1,0 +1,200 @@
+version: 2
+
+models:
+  - name: mkt_daily_settlements
+    description: "Validated daily settlement prices enriched with commodity specs"
+    columns:
+      - name: commodity_symbol
+        description: "CME product symbol"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['DC', 'GDK', 'CSC', 'BLK', 'CB', 'GNF', 'DY']
+      - name: contract_month
+        description: "Contract delivery month"
+        tests:
+          - not_null
+      - name: settlement_date
+        description: "Date of settlement"
+        tests:
+          - not_null
+      - name: settlement_price
+        description: "Settlement price as DECIMAL(12,6)"
+        tests:
+          - not_null
+      - name: commodity_name
+        description: "Human-readable commodity name from specs"
+      - name: is_price_valid
+        description: "True if settlement_price > 0"
+      - name: is_within_range
+        description: "True if price is within reasonable bounds"
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - commodity_symbol
+              - settlement_date
+              - contract_month
+
+  - name: mkt_usda_production
+    description: "Clean USDA dairy production time series"
+    columns:
+      - name: commodity_desc
+        description: "Commodity name"
+        tests:
+          - not_null
+      - name: production_value
+        description: "Production value (numeric, special values filtered out)"
+        tests:
+          - not_null
+      - name: year
+        description: "Reference year"
+        tests:
+          - not_null
+
+  - name: mkt_usda_prices
+    description: "Clean USDA dairy price time series with special value flags"
+    columns:
+      - name: commodity_desc
+        description: "Commodity name"
+        tests:
+          - not_null
+      - name: year
+        description: "Reference year"
+        tests:
+          - not_null
+
+  - name: mkt_feed_costs
+    description: "Feed cost prices from FRED: corn, soybeans and soybean meal with unit conversions"
+    columns:
+      - name: observation_date
+        description: "Date of the price observation"
+        tests:
+          - not_null
+      - name: commodity
+        description: "Feed commodity name (corn, soybeans, soybean_meal)"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['corn', 'soybeans', 'soybean_meal']
+      - name: series_id
+        description: "FRED series identifier"
+        tests:
+          - not_null
+      - name: price_per_metric_ton
+        description: "Price in USD per metric ton"
+        tests:
+          - not_null
+      - name: mom_change_pct
+        description: "Month-over-month percentage change"
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - commodity
+              - observation_date
+
+  - name: mkt_ndpsr_prices
+    description: "NDPSR dairy spot prices and FMMO class prices normalized to CME symbols"
+    columns:
+      - name: commodity_name
+        description: "Human-readable commodity name"
+        tests:
+          - not_null
+      - name: cme_symbol
+        description: "Mapped CME product symbol"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['CB', 'BLK', 'CSC', 'DY', 'GNF', 'DC', 'GDK']
+      - name: report_date
+        description: "Report date (weekly for NDPSR, monthly for FMMO)"
+        tests:
+          - not_null
+      - name: price_per_unit
+        description: "Spot/class price ($/lb for NDPSR, $/cwt for FMMO)"
+        tests:
+          - not_null
+      - name: pop_change_pct
+        description: "Period-over-period percentage change"
+      - name: rolling_4period_avg
+        description: "Rolling 4-period average price"
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - cme_symbol
+              - report_date
+
+  - name: mkt_cot_positioning
+    description: "CFTC COT positioning metrics with net positions, historical percentiles and extreme flags"
+    columns:
+      - name: report_date
+        description: "Weekly report date"
+        tests:
+          - not_null
+      - name: cme_symbol
+        description: "CME product symbol"
+        tests:
+          - not_null
+      - name: open_interest
+        description: "Total open interest (contracts)"
+        tests:
+          - not_null
+      - name: managed_money_net
+        description: "Managed money net position (long - short)"
+        tests:
+          - not_null
+      - name: producer_merchant_net
+        description: "Producer/merchant net position (long - short)"
+        tests:
+          - not_null
+      - name: managed_money_net_pctile
+        description: "Managed money net position percentile (0-100)"
+        tests:
+          - not_null
+      - name: producer_merchant_net_pctile
+        description: "Producer/merchant net position percentile (0-100)"
+        tests:
+          - not_null
+      - name: managed_money_extreme_long
+        description: "True if managed money at >90th percentile net long"
+        tests:
+          - not_null
+      - name: managed_money_extreme_short
+        description: "True if managed money at <10th percentile net short"
+        tests:
+          - not_null
+      - name: producer_merchant_extreme_long
+        description: "True if producer/merchant at >90th percentile net long"
+        tests:
+          - not_null
+      - name: producer_merchant_extreme_short
+        description: "True if producer/merchant at <10th percentile net short"
+        tests:
+          - not_null
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - cme_symbol
+              - report_date
+
+  - name: mkt_treasury_rates
+    description: "FRED treasury rate time series"
+    columns:
+      - name: series_id
+        description: "FRED series identifier"
+        tests:
+          - not_null
+      - name: observation_date
+        description: "Date of observation"
+        tests:
+          - not_null
+      - name: rate_value
+        description: "Treasury rate value"
+        tests:
+          - not_null

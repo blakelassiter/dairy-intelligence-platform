@@ -1,0 +1,213 @@
+version: 2
+
+models:
+  - name: stg_cme_settlements
+    description: "Typed CME settlement data extracted from raw JSONB staging"
+    columns:
+      - name: commodity_symbol
+        description: "CME product symbol (DC, GDK, CSC, BLK, CB, GNF, DY)"
+        tests:
+          - not_null
+      - name: contract_month
+        description: "Contract delivery month (first day of month)"
+        tests:
+          - not_null
+      - name: settlement_date
+        description: "Date of the settlement"
+        tests:
+          - not_null
+      - name: settlement_price
+        description: "Settlement price as DECIMAL(12,6)"
+        tests:
+          - not_null
+      - name: volume
+        description: "Number of contracts traded"
+      - name: open_interest
+        description: "Open interest at end of day"
+      - name: source
+        description: "Data source identifier (seed, cme_datamine)"
+      - name: ingested_at
+        description: "Timestamp when the record was ingested"
+
+  - name: stg_usda_dairy
+    description: "Typed USDA dairy data extracted from raw JSONB staging"
+    columns:
+      - name: commodity_desc
+        description: "Commodity name (MILK, CHEESE, BUTTER, etc.)"
+        tests:
+          - not_null
+      - name: statisticcat_desc
+        description: "Statistic category (PRODUCTION, PRICE RECEIVED)"
+        tests:
+          - not_null
+      - name: unit_desc
+        description: "Unit of measurement"
+      - name: state_name
+        description: "State name or US TOTAL"
+      - name: year
+        description: "Reference year"
+        tests:
+          - not_null
+      - name: freq_desc
+        description: "Frequency (MONTHLY, WEEKLY, ANNUAL)"
+      - name: reference_period_desc
+        description: "Period description (JAN, FEB, etc.)"
+      - name: value
+        description: "Parsed numeric value (NULL for special codes D, NA, S)"
+      - name: special_value_flag
+        description: "Special value code (D, Z, NA, S) or NULL for normal values"
+      - name: raw_value
+        description: "Original string value from source"
+
+  - name: stg_fred_rates
+    description: "Typed FRED economic data extracted from raw JSONB staging"
+    columns:
+      - name: series_id
+        description: "FRED series identifier (DGS3MO, DGS1, DGS2, DGS5, DGS10)"
+        tests:
+          - not_null
+      - name: observation_date
+        description: "Date of the observation"
+        tests:
+          - not_null
+      - name: value
+        description: "Observation value as DECIMAL(12,4)"
+      - name: source
+        description: "Data source identifier (seed, fred)"
+      - name: ingested_at
+        description: "Timestamp when the record was ingested"
+
+  - name: stg_usda_cold_storage
+    description: "Typed USDA cold storage inventory data extracted from raw JSONB staging"
+    columns:
+      - name: commodity_desc
+        description: "Commodity name (BUTTER, CHEESE, WHEY, MILK, BUTTERMILK)"
+        tests:
+          - not_null
+      - name: short_desc
+        description: "Full NASS item description distinguishing sub-categories"
+      - name: report_date
+        description: "First day of the report month"
+        tests:
+          - not_null
+      - name: stocks_lbs
+        description: "Inventory level in pounds"
+        tests:
+          - not_null
+      - name: year
+        description: "Reference year"
+        tests:
+          - not_null
+      - name: reference_period_desc
+        description: "Month abbreviation (JAN, FEB, etc.)"
+      - name: state_name
+        description: "Geographic level (US TOTAL for national)"
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - commodity_desc
+              - short_desc
+              - report_date
+
+  - name: stg_usda_ndpsr
+    description: "Typed AMS DataMart NDPSR spot prices and FMMO class prices"
+    columns:
+      - name: source_report
+        description: "Report type (ndpsr or fmmo)"
+        tests:
+          - not_null
+      - name: report_id
+        description: "AMS report ID (2993 for NDPSR, 2991 for FMMO)"
+        tests:
+          - not_null
+      - name: product
+        description: "Product key (butter, cheddar_blocks, cheddar_barrels, dry_whey, nfdm, class_iii, class_iv)"
+        tests:
+          - not_null
+      - name: report_date
+        description: "Date of the report (weekly for NDPSR, monthly 1st for FMMO)"
+        tests:
+          - not_null
+      - name: price
+        description: "Price value ($/lb for NDPSR, $/cwt for FMMO)"
+        tests:
+          - not_null
+      - name: sales_volume
+        description: "Sales volume in pounds (NDPSR only, NULL for FMMO)"
+      - name: unit
+        description: "Price unit ($/lb or $/cwt)"
+      - name: frequency
+        description: "Report frequency (weekly or monthly)"
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          # AMS DataMart pagination windows overlap, producing exact
+          # duplicates at boundaries. Downstream mkt_ndpsr_prices deduplicates.
+          arguments:
+            combination_of_columns:
+              - product
+              - report_date
+          config:
+            severity: warn
+
+  - name: stg_cftc_cot
+    description: "Typed CFTC COT positioning data extracted from raw JSONB staging"
+    columns:
+      - name: report_date
+        description: "Weekly report date (Tuesday)"
+        tests:
+          - not_null
+      - name: commodity
+        description: "CFTC commodity name"
+        tests:
+          - not_null
+      - name: cme_symbol
+        description: "Mapped CME product symbol"
+        tests:
+          - not_null
+      - name: open_interest
+        description: "Total open interest (contracts)"
+        tests:
+          - not_null
+      - name: producer_merchant_long
+        description: "Producer/merchant long positions"
+        tests:
+          - not_null
+      - name: producer_merchant_short
+        description: "Producer/merchant short positions"
+        tests:
+          - not_null
+      - name: managed_money_long
+        description: "Managed money long positions"
+        tests:
+          - not_null
+      - name: managed_money_short
+        description: "Managed money short positions"
+        tests:
+          - not_null
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - cme_symbol
+              - report_date
+
+  - name: stg_eia_energy
+    description: "Typed EIA energy price data extracted from raw JSONB staging"
+    columns:
+      - name: series_id
+        description: "Energy commodity symbol (CL for WTI Crude, NG for Henry Hub)"
+        tests:
+          - not_null
+      - name: observation_date
+        description: "Date of the price observation"
+        tests:
+          - not_null
+      - name: price
+        description: "Spot price as DECIMAL(12,6)"
+      - name: price_unit
+        description: "Price unit ($/bbl for crude, $/MMBtu for natural gas)"
+      - name: source
+        description: "Data source identifier (seed, eia)"
+      - name: ingested_at
+        description: "Timestamp when the record was ingested"

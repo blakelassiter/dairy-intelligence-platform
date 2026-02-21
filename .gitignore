@@ -1,0 +1,124 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# uv
+.python-version
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+.ropeproject
+*.sublime-project
+*.sublime-workspace
+.fleet/
+.nova/
+*.code-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+tags
+[._]*.un~
+
+# Emacs
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# AI/Agent development tools
+.claude/
+.claude_history/
+.cursor/
+.cursor-hierarchies/
+.cursorignore
+.cursorindexingignore
+.codeium/
+.tabnine/
+.windsurf/
+.aider*
+.continue/
+.copilot/
+.github/copilot/
+.cody/
+.sourcegraph/
+.supermaven/
+.codium/
+.qodo/
+CLAUDE.md
+.claudeignore
+
+# Environment
+.env
+.env.local
+
+# Docker
+docker-compose.override.yml
+
+# Database
+*.db
+*.sqlite3
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Dagster
+pipelines/storage/
+.dagster/
+.tmp_dagster_home*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.hypothesis/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Seed data (generated, not committed)
+data/seed/*.csv
+
+# Internal working artifacts
+docs/build/
+
+# Alembic
+alembic/__pycache__/

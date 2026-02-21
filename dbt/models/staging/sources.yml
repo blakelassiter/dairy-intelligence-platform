@@ -1,0 +1,125 @@
+version: 2
+
+sources:
+  - name: staging
+    schema: staging
+    description: "Raw data landed by Dagster ingestion assets. JSONB columns preserve source format."
+    tables:
+      - name: raw_cme_settlements
+        description: "Raw CME settlement data as JSONB"
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after:
+            count: 26
+            period: hour
+        columns:
+          - name: id
+            description: "UUID primary key"
+          - name: ingested_at
+            description: "Timestamp when the record was ingested"
+          - name: source
+            description: "Data source identifier (cme_datamine, seed)"
+          - name: raw_data
+            description: "Raw settlement data as JSONB"
+
+      - name: raw_usda_dairy
+        description: "Raw USDA NASS dairy data as JSONB"
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after:
+            count: 8
+            period: day
+        columns:
+          - name: id
+            description: "UUID primary key"
+          - name: ingested_at
+            description: "Timestamp when the record was ingested"
+          - name: source
+            description: "Data source identifier (usda_nass, seed)"
+          - name: raw_data
+            description: "Raw USDA record as JSONB"
+
+      - name: raw_fred_rates
+        description: "Raw FRED economic data as JSONB"
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after:
+            count: 26
+            period: hour
+        columns:
+          - name: id
+            description: "UUID primary key"
+          - name: ingested_at
+            description: "Timestamp when the record was ingested"
+          - name: source
+            description: "Data source identifier (fred, seed)"
+          - name: raw_data
+            description: "Raw FRED observation as JSONB"
+
+      - name: raw_usda_cold_storage
+        description: "Raw USDA NASS cold storage inventory data as JSONB"
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after:
+            count: 35
+            period: day
+        columns:
+          - name: id
+            description: "UUID primary key"
+          - name: ingested_at
+            description: "Timestamp when the record was ingested"
+          - name: source
+            description: "Data source identifier (usda_nass, seed)"
+          - name: raw_data
+            description: "Raw USDA cold storage record as JSONB"
+
+      - name: raw_usda_ndpsr
+        description: "Raw AMS DataMart NDPSR spot prices and FMMO class prices as JSONB"
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after:
+            count: 10
+            period: day
+        columns:
+          - name: id
+            description: "UUID primary key"
+          - name: ingested_at
+            description: "Timestamp when the record was ingested"
+          - name: source
+            description: "Data source identifier (ams_datamart, seed)"
+          - name: raw_data
+            description: "Normalized AMS record as JSONB (product, report_date, price, sales_volume, unit, frequency)"
+
+      - name: raw_eia_energy
+        description: "Raw EIA energy price data as JSONB"
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after:
+            count: 26
+            period: hour
+        columns:
+          - name: id
+            description: "UUID primary key"
+          - name: ingested_at
+            description: "Timestamp when the record was ingested"
+          - name: source
+            description: "Data source identifier (eia, seed)"
+          - name: raw_data
+            description: "Raw EIA observation as JSONB"
+
+      - name: raw_cftc_cot
+        description: "Raw CFTC Commitments of Traders disaggregated report as JSONB"
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after:
+            count: 10
+            period: day
+        columns:
+          - name: id
+            description: "UUID primary key"
+          - name: ingested_at
+            description: "Timestamp when the record was ingested"
+          - name: source
+            description: "Data source identifier (cftc, seed)"
+          - name: raw_data
+            description: "Raw COT positioning record as JSONB"

@@ -1,0 +1,10 @@
+symbol,name,asset_class,exchange,contract_size,price_unit,tick_size,contract_months,settlement_type
+DC,Class III Milk,dairy,CME,200000,$/cwt,0.01,24,cash
+GDK,Class IV Milk,dairy,CME,200000,$/cwt,0.01,24,cash
+CSC,Cash-Settled Cheese,dairy,CME,20000,$/lb,0.001,24,cash
+BLK,Block Cheese,dairy,CME,20000,$/lb,0.001,24,cash
+CB,Cash-Settled Butter,dairy,CME,20000,$/lb,0.0025,24,cash
+GNF,Nonfat Dry Milk,dairy,CME,44000,$/lb,0.0025,24,cash
+DY,Dry Whey,dairy,CME,44000,$/lb,0.0025,24,cash
+CL,WTI Crude Oil,energy,NYMEX,1000,$/bbl,0.01,12,physical
+NG,Henry Hub Natural Gas,energy,NYMEX,10000,$/MMBtu,0.001,12,physical

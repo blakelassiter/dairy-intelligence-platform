@@ -1,0 +1,184 @@
+version: 2
+
+models:
+  - name: trade_signals
+    description: "Rule-based BUY/WAIT/SELL trade signals combining curve shape, seasonal position, margin trends, market drivers and institutional positioning"
+    columns:
+      - name: signal_id
+        description: "Deterministic MD5 hash of commodity_symbol + signal_date"
+        tests:
+          - not_null
+          - unique
+      - name: commodity_symbol
+        description: "CME product symbol"
+        tests:
+          - not_null
+      - name: signal_date
+        description: "Date the signal was generated"
+        tests:
+          - not_null
+      - name: direction
+        description: "Signal direction: BUY, WAIT or SELL"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['BUY', 'WAIT', 'SELL']
+      - name: confidence
+        description: "Signal confidence score between 0 and 1"
+        tests:
+          - not_null
+      - name: rationale
+        description: "Human-readable signal explanation"
+        tests:
+          - not_null
+      - name: expires_at
+        description: "Signal expiry timestamp (24 hours after signal_date)"
+        tests:
+          - not_null
+      - name: curve_shape
+        description: "Term structure shape: contango, backwardation or flat"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['contango', 'backwardation', 'flat']
+      - name: front_month_price
+        description: "Front-month settlement price"
+        tests:
+          - not_null
+      - name: back_month_price
+        description: "12-month deferred settlement price"
+        tests:
+          - not_null
+      - name: market_driver_bias
+        description: "Strongest market driver directional bias: bullish, bearish or neutral"
+        tests:
+          - accepted_values:
+              values: ['bullish', 'bearish', 'neutral']
+      - name: cot_bias
+        description: "COT institutional positioning bias: bullish, bearish or neutral"
+        tests:
+          - accepted_values:
+              values: ['bullish', 'bearish', 'neutral']
+
+  - name: signal_backtest
+    description: "Three-way backtest comparing 3-condition, 4-condition and 5-condition signal model variants with directional accuracy at 1d, 5d and 20d horizons"
+    columns:
+      - name: signal_date
+        description: "Date the signal was generated"
+        tests:
+          - not_null
+      - name: commodity_symbol
+        description: "CME product symbol"
+        tests:
+          - not_null
+      - name: model_variant
+        description: "Signal model tier"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['3-condition', '4-condition', '5-condition']
+      - name: signal_direction
+        description: "Reconstructed signal direction for this model variant"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['BUY', 'SELL', 'WAIT']
+      - name: confidence_score
+        description: "Signal confidence between 0 and 1"
+        tests:
+          - not_null
+
+  - name: signal_model_summary
+    description: "Aggregated backtest metrics per model variant and commodity with hit rates, return statistics and improvement deltas vs base model"
+    columns:
+      - name: model_variant
+        description: "Signal model tier"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['3-condition', '4-condition', '5-condition']
+      - name: commodity_symbol
+        description: "CME product symbol or ALL for overall summary"
+        tests:
+          - not_null
+      - name: total_signals
+        description: "Count of actionable signals (excluding WAIT)"
+        tests:
+          - not_null
+
+  - name: dislocations
+    description: "Abnormal spread alerts between related dairy instruments"
+    columns:
+      - name: dislocation_id
+        description: "Deterministic MD5 hash of spread_name + detection_date"
+        tests:
+          - not_null
+      - name: detection_date
+        description: "Date the dislocation was detected"
+        tests:
+          - not_null
+      - name: instrument_a
+        description: "First instrument in the spread pair"
+        tests:
+          - not_null
+      - name: instrument_b
+        description: "Second instrument in the spread pair"
+        tests:
+          - not_null
+      - name: spread_name
+        description: "Human-readable name for the spread relationship"
+        tests:
+          - not_null
+      - name: z_score
+        description: "Standard deviations from 60-day rolling mean"
+        tests:
+          - not_null
+      - name: estimated_value_per_unit
+        description: "Estimated dollar value of acting on the dislocation"
+        tests:
+          - not_null
+      - name: suggested_action
+        description: "Recommended response text"
+        tests:
+          - not_null
+
+  - name: pricing_scenarios
+    description: "Cost-based pricing scenarios for dairy products using forward curve data and configurable margin targets"
+    columns:
+      - name: scenario_id
+        description: "Deterministic MD5 hash of product + calculation_date"
+        tests:
+          - not_null
+          - unique
+      - name: product
+        description: "Dairy product name"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['cheddar_cheese', 'butter', 'nfdm', 'dry_whey']
+      - name: calculation_date
+        description: "Date of the pricing calculation"
+        tests:
+          - not_null
+      - name: target_margin_pct
+        description: "Target profit margin as decimal between 0 and 1"
+        tests:
+          - not_null
+      - name: recommended_quote
+        description: "Minimum selling price per lb that achieves target margin"
+        tests:
+          - not_null
+      - name: total_cost_per_lb
+        description: "Milk cost plus processing cost per lb"
+        tests:
+          - not_null
+      - name: milk_cost_per_lb
+        description: "Raw material cost per lb of product"
+        tests:
+          - not_null
+      - name: cost_trend
+        description: "Cost direction over last 10 trading days: rising, falling or stable"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['rising', 'falling', 'stable']

@@ -1,0 +1,91 @@
+services:
+  timescaledb:
+    image: timescale/timescaledb:latest-pg16
+    container_name: dairy_intel_db
+    environment:
+      POSTGRES_USER: dairy_intel
+      POSTGRES_PASSWORD: dairy_intel
+      POSTGRES_DB: dairy_intel
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dairy_intel"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: dairy_intel_redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  dagster:
+    build:
+      context: .
+      dockerfile: Dockerfile.python
+    container_name: dairy_intel_dagster
+    command: dagster dev -h 0.0.0.0 -p 3000 -f pipelines/definitions.py
+    ports:
+      - "3001:3000"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://dairy_intel:dairy_intel@timescaledb:5432/dairy_intel
+      DATABASE_URL_SYNC: postgresql://dairy_intel:dairy_intel@timescaledb:5432/dairy_intel
+      DAGSTER_DATABASE_URL: postgresql://dairy_intel:dairy_intel@timescaledb:5432/dairy_intel
+      DB_HOST: timescaledb
+      DB_PORT: "5432"
+      DB_USER: dairy_intel
+      DB_PASSWORD: dairy_intel
+      DB_NAME: dairy_intel
+      REDIS_URL: redis://redis:6379/0
+      DATA_SOURCE_MODE: seed
+      LOG_FORMAT: json
+    depends_on:
+      timescaledb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./data/seed:/app/data/seed
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.python
+    container_name: dairy_intel_api
+    command: uvicorn src.api.app:create_app --factory --host 0.0.0.0 --port 8000
+    ports:
+      - "8001:8000"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://dairy_intel:dairy_intel@timescaledb:5432/dairy_intel
+      DATABASE_URL_SYNC: postgresql://dairy_intel:dairy_intel@timescaledb:5432/dairy_intel
+      REDIS_URL: redis://redis:6379/0
+      LOG_FORMAT: json
+    depends_on:
+      timescaledb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.python
+    container_name: dairy_intel_dashboard
+    command: streamlit run dashboard/Decision_Brief.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    environment:
+      API_URL: http://api:8000
+    depends_on:
+      - api
+
+volumes:
+  pgdata:

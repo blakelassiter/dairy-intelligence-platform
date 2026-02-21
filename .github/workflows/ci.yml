@@ -1,0 +1,137 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+env:
+  DATABASE_URL_SYNC: postgresql://dairy_intel:dairy_intel@localhost:5432/dairy_intel
+  DATABASE_URL: postgresql+asyncpg://dairy_intel:dairy_intel@localhost:5432/dairy_intel
+  DB_HOST: localhost
+  DB_PORT: 5432
+  DB_USER: dairy_intel
+  DB_PASSWORD: dairy_intel
+  DB_NAME: dairy_intel
+  REDIS_URL: redis://localhost:6379/0
+  DATA_SOURCE_MODE: seed
+  LOG_FORMAT: json
+  LOG_LEVEL: INFO
+
+jobs:
+  lint-and-test:
+    name: Lint and Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
+
+      - name: Set up Python
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync --all-extras
+
+      - name: Ruff check
+        run: uv run ruff check .
+
+      - name: Ruff format check
+        run: uv run ruff format --check .
+
+      - name: Mypy
+        run: uv run mypy src/ --ignore-missing-imports
+
+      - name: Unit and golden tests
+        run: uv run pytest tests/unit/ tests/golden/ -v --tb=short
+
+      - name: dbt compile
+        run: |
+          cd dbt && uv run dbt deps --profiles-dir .
+          cd dbt && uv run dbt compile --profiles-dir .
+        env:
+          DB_HOST: localhost
+          DB_PORT: 5432
+          DB_USER: dairy_intel
+          DB_PASSWORD: dairy_intel
+          DB_NAME: dairy_intel
+
+  integration:
+    name: Integration Tests
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    needs: lint-and-test
+
+    services:
+      timescaledb:
+        image: timescale/timescaledb:latest-pg16
+        env:
+          POSTGRES_USER: dairy_intel
+          POSTGRES_PASSWORD: dairy_intel
+          POSTGRES_DB: dairy_intel
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
+
+      - name: Set up Python
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync --all-extras
+
+      - name: Run Alembic migrations
+        run: uv run alembic -c alembic/alembic.ini upgrade head
+
+      - name: Generate seed data
+        run: uv run python scripts/generate_seed_data.py
+
+      - name: dbt deps
+        run: cd dbt && uv run dbt deps --profiles-dir .
+
+      - name: dbt seed
+        run: cd dbt && uv run dbt seed --profiles-dir .
+
+      - name: dbt build
+        run: cd dbt && uv run dbt build --profiles-dir .
+
+      - name: dbt test
+        run: cd dbt && uv run dbt test --profiles-dir .
+
+      - name: Integration tests
+        run: uv run pytest tests/integration/ -v --tb=short
+        env:
+          USDA_NASS_API_KEY: ${{ secrets.USDA_NASS_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+
+      - name: Coverage report
+        run: uv run pytest --cov=src --cov-report=term-missing tests/unit/ tests/golden/ tests/integration/
