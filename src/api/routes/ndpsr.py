@@ -1,6 +1,7 @@
 """NDPSR dairy spot price and basis endpoints."""
 
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -28,7 +29,7 @@ async def get_ndpsr_prices(
     Products Sales Report that CME dairy futures settle against.
     """
     conditions: list[str] = []
-    params: dict = {"limit": limit}
+    params: dict[str, Any] = {"limit": limit}
 
     if commodity:
         conditions.append("cme_symbol = :commodity")
@@ -80,7 +81,7 @@ async def get_ndpsr_basis(
     and realized price.
     """
     conditions: list[str] = []
-    params: dict = {"limit": limit}
+    params: dict[str, Any] = {"limit": limit}
 
     if commodity:
         conditions.append("commodity_symbol = :commodity")

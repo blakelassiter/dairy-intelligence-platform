@@ -42,7 +42,7 @@ async def ready(
         status_code = 503
 
     try:
-        await redis.ping()
+        await redis.ping()  # type: ignore[misc]
     except Exception:
         result["redis"] = "unavailable"
         result["status"] = "degraded"
@@ -87,7 +87,7 @@ async def source_status(
 
         last_ingestion = None
         try:
-            row = await db.execute(select(func.max(table_cls.ingested_at)))
+            row = await db.execute(select(func.max(table_cls.ingested_at)))  # type: ignore[attr-defined]
             last_ingestion = row.scalar_one_or_none()
         except Exception:
             pass

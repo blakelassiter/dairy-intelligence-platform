@@ -1,6 +1,7 @@
 """Trade signal and dislocation scanner endpoints."""
 
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -29,7 +30,7 @@ async def get_trade_signals(
     to filter to non-expired signals only.
     """
     conditions: list[str] = []
-    params: dict = {}
+    params: dict[str, Any] = {}
 
     if active_only:
         conditions.append("expires_at > now()")
@@ -94,7 +95,7 @@ async def get_dislocations(
     Only returns non-expired dislocations above the z-score threshold.
     """
     conditions = ["expires_at > now()", "abs(z_score) >= :min_z"]
-    params: dict = {"min_z": min_z_score}
+    params: dict[str, Any] = {"min_z": min_z_score}
 
     if commodity:
         upper = commodity.upper()

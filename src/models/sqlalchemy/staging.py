@@ -7,6 +7,7 @@ Dagster writes to these tables, dbt reads from them.
 
 import datetime
 import uuid
+from typing import Any
 
 from sqlalchemy import DateTime, String, func
 from sqlalchemy.dialects.postgresql import JSONB, UUID
@@ -24,7 +25,7 @@ class RawCMESettlement(Base):
         DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     source: Mapped[str] = mapped_column(String(50), nullable=False, server_default="cme_datamine")
-    raw_data: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    raw_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
 
 
 class RawUSDADairy(Base):
@@ -36,7 +37,7 @@ class RawUSDADairy(Base):
         DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     source: Mapped[str] = mapped_column(String(50), nullable=False, server_default="usda_nass")
-    raw_data: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    raw_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
 
 
 class RawFREDRates(Base):
@@ -48,7 +49,7 @@ class RawFREDRates(Base):
         DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     source: Mapped[str] = mapped_column(String(50), nullable=False, server_default="fred")
-    raw_data: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    raw_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
 
 
 class RawUSDAColdStorage(Base):
@@ -60,7 +61,7 @@ class RawUSDAColdStorage(Base):
         DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     source: Mapped[str] = mapped_column(String(50), nullable=False, server_default="usda_nass")
-    raw_data: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    raw_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
 
 
 class RawUSDANdpsr(Base):
@@ -72,7 +73,7 @@ class RawUSDANdpsr(Base):
         DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     source: Mapped[str] = mapped_column(String(50), nullable=False, server_default="usda_nass")
-    raw_data: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    raw_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
 
 
 class RawEIAEnergy(Base):
@@ -84,7 +85,7 @@ class RawEIAEnergy(Base):
         DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     source: Mapped[str] = mapped_column(String(50), nullable=False, server_default="eia")
-    raw_data: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    raw_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
 
 
 class RawCFTCCot(Base):
@@ -96,4 +97,4 @@ class RawCFTCCot(Base):
         DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     source: Mapped[str] = mapped_column(String(50), nullable=False, server_default="cftc")
-    raw_data: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    raw_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)

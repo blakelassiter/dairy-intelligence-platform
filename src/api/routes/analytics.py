@@ -1,6 +1,7 @@
 """Seasonality and anomaly detection endpoints."""
 
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -73,7 +74,7 @@ async def get_anomalies(
     its 30-day rolling average.
     """
     conditions: list[str] = []
-    params: dict = {"limit": limit}
+    params: dict[str, Any] = {"limit": limit}
 
     if commodity:
         symbol = _validate_commodity(commodity)

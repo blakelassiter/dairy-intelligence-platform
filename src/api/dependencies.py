@@ -18,9 +18,11 @@ async def get_db_session(request: Request) -> AsyncGenerator[AsyncSession, None]
 
 async def get_redis(request: Request) -> Redis:
     """Return the app-level Redis client."""
-    return request.app.state.redis
+    client: Redis = request.app.state.redis
+    return client
 
 
 def get_settings(request: Request) -> Settings:
     """Return the app-level Settings instance."""
-    return request.app.state.settings
+    settings: Settings = request.app.state.settings
+    return settings

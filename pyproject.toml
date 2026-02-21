@@ -83,5 +83,10 @@ markers = [
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
+[dependency-groups]
+dev = [
+    "types-python-dateutil>=2.9.0.20260124",
+]
+
 [tool.hatch.build.targets.wheel]
 packages = ["src"]

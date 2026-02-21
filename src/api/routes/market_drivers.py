@@ -1,6 +1,7 @@
 """Cross-market correlation and market driver endpoints."""
 
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -65,7 +66,7 @@ async def get_correlations(
     Optionally filter by a specific relationship.
     """
     conditions: list[str] = []
-    params: dict = {}
+    params: dict[str, Any] = {}
 
     if relationship:
         conditions.append("relationship = :relationship")

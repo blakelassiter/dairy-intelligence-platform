@@ -53,7 +53,8 @@ class USDANASSClient:
             source_name="usda_nass",
         )
         data = response.json()
-        return data.get("data", [])
+        result: list[dict[str, str]] = data.get("data", [])
+        return result
 
     async def _fetch_by_year_range(
         self,

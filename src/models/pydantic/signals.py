@@ -2,7 +2,7 @@
 
 from datetime import date, datetime
 from decimal import Decimal
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -81,7 +81,7 @@ class VaRResult(BaseModel):
 DAIRY_PRODUCTS = Literal["cheddar_cheese", "butter", "nfdm", "dry_whey"]
 
 # Product definitions: source instrument, yield factor (lbs product per cwt milk)
-PRODUCT_SPECS: dict[str, dict] = {
+PRODUCT_SPECS: dict[str, dict[str, Any]] = {
     "cheddar_cheese": {"instrument": "DC", "yield_factor": Decimal("10.0")},
     "butter": {"instrument": "GDK", "yield_factor": Decimal("4.39")},
     "nfdm": {"instrument": "GDK", "yield_factor": Decimal("8.07")},

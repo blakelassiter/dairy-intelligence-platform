@@ -1,6 +1,7 @@
 """Cold storage inventory analysis endpoints."""
 
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -29,7 +30,7 @@ async def get_cold_storage(
     is a leading indicator for dairy prices.
     """
     conditions: list[str] = []
-    params: dict = {"limit": limit}
+    params: dict[str, Any] = {"limit": limit}
 
     if commodity:
         conditions.append("commodity_desc = :commodity")

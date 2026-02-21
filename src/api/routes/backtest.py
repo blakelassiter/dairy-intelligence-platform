@@ -1,6 +1,7 @@
 """Signal model backtest endpoints."""
 
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -25,7 +26,7 @@ async def get_backtest_summary(
     and 5-condition signal model variants. Includes per-commodity and
     overall summaries with hit rates at 1d, 5d and 20d horizons."""
     conditions: list[str] = []
-    params: dict = {}
+    params: dict[str, Any] = {}
 
     if commodity:
         conditions.append("commodity_symbol = :commodity")
@@ -84,7 +85,7 @@ async def get_backtest_detail(
     """Returns signal-level backtest results for a specific commodity
     with all three model variants and hit/miss outcomes at each horizon."""
     conditions = ["commodity_symbol = :commodity"]
-    params: dict = {"commodity": commodity.upper(), "limit": limit}
+    params: dict[str, Any] = {"commodity": commodity.upper(), "limit": limit}
 
     if model_variant:
         conditions.append("model_variant = :variant")

@@ -7,6 +7,7 @@ relax strict mode for API serialization.
 
 from datetime import date, datetime
 from decimal import Decimal
+from typing import Any
 
 from pydantic import BaseModel, field_serializer
 
@@ -506,7 +507,7 @@ class COTSummaryResponse(BaseModel):
 class PaginatedResponse(BaseModel):
     """Generic paginated wrapper."""
 
-    items: list
+    items: list[Any]
     total: int
     limit: int
     offset: int

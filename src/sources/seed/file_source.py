@@ -9,6 +9,7 @@ import csv
 from datetime import date
 from decimal import Decimal
 from pathlib import Path
+from typing import Any
 
 from src.models.pydantic.fred import FREDObservation
 from src.models.pydantic.settlements import SettlementPrice
@@ -153,8 +154,8 @@ class SeedAMSSource:
             return []
         return _read_csv_skip_comments(filepath)
 
-    async def fetch_ndpsr_prices(self, start_date: date, end_date: date) -> list[dict]:
-        results: list[dict] = []
+    async def fetch_ndpsr_prices(self, start_date: date, end_date: date) -> list[dict[str, Any]]:
+        results: list[dict[str, Any]] = []
         for row in self._read_records():
             if row["source_report"] != "ndpsr":
                 continue
@@ -175,8 +176,8 @@ class SeedAMSSource:
             )
         return results
 
-    async def fetch_fmmo_prices(self, start_date: date, end_date: date) -> list[dict]:
-        results: list[dict] = []
+    async def fetch_fmmo_prices(self, start_date: date, end_date: date) -> list[dict[str, Any]]:
+        results: list[dict[str, Any]] = []
         for row in self._read_records():
             if row["source_report"] != "fmmo":
                 continue
@@ -197,7 +198,7 @@ class SeedAMSSource:
             )
         return results
 
-    async def fetch_all_prices(self, start_date: date, end_date: date) -> list[dict]:
+    async def fetch_all_prices(self, start_date: date, end_date: date) -> list[dict[str, Any]]:
         ndpsr = await self.fetch_ndpsr_prices(start_date, end_date)
         fmmo = await self.fetch_fmmo_prices(start_date, end_date)
         return ndpsr + fmmo
@@ -268,13 +269,13 @@ class SeedCFTCSource:
     def __init__(self, data_dir: Path | None = None) -> None:
         self.data_dir = data_dir or Path("data/seed")
 
-    async def fetch_cot_data(self, start_year: int, end_year: int) -> list[dict]:
+    async def fetch_cot_data(self, start_year: int, end_year: int) -> list[dict[str, Any]]:
         filepath = self.data_dir / "cftc_cot_dairy.csv"
         if not filepath.exists():
             return []
 
         rows = _read_csv_skip_comments(filepath)
-        results: list[dict] = []
+        results: list[dict[str, Any]] = []
 
         for row in rows:
             report_date = date.fromisoformat(row["report_date"])

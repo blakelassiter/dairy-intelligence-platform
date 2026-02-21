@@ -2,6 +2,7 @@
 
 from datetime import date, timedelta
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from redis.asyncio import Redis
@@ -75,7 +76,7 @@ async def get_curve(
 
     # Database fallback
     method_filter = ""
-    params: dict = {"symbol": symbol}
+    params: dict[str, Any] = {"symbol": symbol}
     if method:
         method_filter = "AND interpolation_method = :method"
         params["method"] = method

@@ -2,6 +2,7 @@
 
 from datetime import date
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -30,7 +31,7 @@ async def get_feed_costs(
     per-bushel and per-short-ton conversions and month-over-month changes.
     """
     conditions: list[str] = []
-    params: dict = {}
+    params: dict[str, Any] = {}
 
     if commodity:
         conditions.append("commodity = :commodity")

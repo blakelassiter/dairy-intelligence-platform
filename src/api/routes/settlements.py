@@ -2,6 +2,7 @@
 
 from datetime import date
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -32,7 +33,7 @@ async def get_settlements(
     symbol = _validate_commodity(commodity)
 
     conditions = ["commodity_symbol = :symbol", "is_price_valid = true"]
-    params: dict = {"symbol": symbol, "limit": limit, "offset": offset}
+    params: dict[str, Any] = {"symbol": symbol, "limit": limit, "offset": offset}
 
     if start_date:
         conditions.append("settlement_date >= :start_date")

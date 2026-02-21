@@ -3,7 +3,7 @@
 Reads from .env file and environment variables.
 """
 
-from typing import Literal
+from typing import Literal, cast
 
 import structlog
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -75,7 +75,7 @@ class Settings(BaseSettings):
         """Return the per-source override if set, else the global default."""
         override = getattr(self, f"{source}_source_mode", None)
         if override is not None:
-            return override
+            return cast("SourceMode", override)
         return self.data_source_mode
 
     def get_effective_source_mode(self, source: str) -> SourceMode:

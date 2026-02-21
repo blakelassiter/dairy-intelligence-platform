@@ -2,6 +2,7 @@
 
 from datetime import date
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy import text
@@ -30,7 +31,7 @@ async def get_crush_margins(
     Crush margin = (cheese_price * 10.0 + whey_price * 5.8) - milk_price.
     """
     conditions: list[str] = []
-    params: dict = {}
+    params: dict[str, Any] = {}
 
     if start_date:
         conditions.append("settlement_date >= :start_date")
@@ -118,7 +119,7 @@ async def get_basis(
     symbol = _validate_commodity(commodity)
 
     conditions = ["commodity_symbol = :symbol"]
-    params: dict = {"symbol": symbol}
+    params: dict[str, Any] = {"symbol": symbol}
 
     if start_date:
         conditions.append("settlement_date >= :start_date")

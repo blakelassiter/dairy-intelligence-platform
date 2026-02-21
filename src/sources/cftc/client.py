@@ -12,6 +12,7 @@ Uses the shared retry utility for transient download failures.
 
 import os
 import tempfile
+from typing import Any
 
 import structlog
 
@@ -42,7 +43,7 @@ SYMBOL_TO_COMMODITY: dict[str, str] = {
 _DAIRY_FILTER = "MILK|CHEESE|BUTTER|WHEY|NONFAT"
 
 
-def _normalize_row(row: dict, market_name: str) -> dict:
+def _normalize_row(row: dict[str, Any], market_name: str) -> dict[str, Any]:
     """Normalize a raw cot_reports row into our standard schema.
 
     Handles the inconsistent column naming in the CFTC disaggregated
@@ -70,7 +71,7 @@ def _normalize_row(row: dict, market_name: str) -> dict:
     }
 
 
-def _download_cot_year(year: int):
+def _download_cot_year(year: int) -> Any:
     """Download and parse a single year of COT data with retry."""
     import cot_reports as cot
 
@@ -90,7 +91,7 @@ class CFTCClient:
     disaggregated futures report. Downloads are cached by year.
     """
 
-    async def fetch_cot_data(self, start_year: int, end_year: int) -> list[dict]:
+    async def fetch_cot_data(self, start_year: int, end_year: int) -> list[dict[str, Any]]:
         """Fetch disaggregated COT data for dairy futures.
 
         Args:
@@ -100,7 +101,7 @@ class CFTCClient:
         Returns:
             List of normalized COT record dicts.
         """
-        all_records: list[dict] = []
+        all_records: list[dict[str, Any]] = []
 
         for year in range(start_year, end_year + 1):
             logger.info("cftc_fetch_year", year=year)

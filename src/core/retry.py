@@ -69,7 +69,7 @@ def calculate_backoff(
     """
     delay = min(base_delay * (2**attempt), max_delay)
     jitter = delay * random.uniform(0, JITTER_FRACTION)
-    return delay + jitter
+    return float(delay + jitter)
 
 
 def parse_retry_after(response: httpx.Response) -> float | None:

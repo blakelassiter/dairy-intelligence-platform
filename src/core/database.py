@@ -2,14 +2,19 @@
 
 from collections.abc import AsyncGenerator
 
-from sqlalchemy import create_engine
-from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
+from sqlalchemy import Engine, create_engine
+from sqlalchemy.ext.asyncio import (
+    AsyncEngine,
+    AsyncSession,
+    async_sessionmaker,
+    create_async_engine,
+)
 from sqlalchemy.orm import Session, sessionmaker
 
 from src.core.config import Settings
 
 
-def create_sync_engine(settings: Settings):
+def create_sync_engine(settings: Settings) -> Engine:
     """Create a synchronous SQLAlchemy engine. Used by Alembic and dbt."""
     return create_engine(
         settings.database_url_sync,
@@ -19,7 +24,7 @@ def create_sync_engine(settings: Settings):
     )
 
 
-def create_async_db_engine(settings: Settings):
+def create_async_db_engine(settings: Settings) -> AsyncEngine:
     """Create an async SQLAlchemy engine. Used by FastAPI and Dagster."""
     return create_async_engine(
         settings.database_url,

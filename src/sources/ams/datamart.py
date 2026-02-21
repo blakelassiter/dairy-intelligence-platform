@@ -145,7 +145,8 @@ class AMSDataMartClient:
         )
         data = response.json()
         if isinstance(data, dict):
-            return data.get("results", [])
+            results: list[dict[str, Any]] = data.get("results", [])
+            return results
         if isinstance(data, list):
             return data
         logger.warning(

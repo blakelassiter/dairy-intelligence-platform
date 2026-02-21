@@ -2,6 +2,7 @@
 
 import hashlib
 from decimal import Decimal
+from typing import Any
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy import text
@@ -33,7 +34,7 @@ async def get_pricing_scenarios(
     conditions = [
         "calculation_date = (SELECT MAX(calculation_date) FROM signals.pricing_scenarios)"
     ]
-    params: dict = {}
+    params: dict[str, Any] = {}
 
     if product:
         if product not in VALID_PRODUCTS:

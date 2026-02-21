@@ -7,6 +7,7 @@ Supports multiple confidence levels and holding periods.
 import math
 from datetime import date
 from decimal import Decimal
+from typing import Any
 
 import numpy as np
 import pandas as pd
@@ -14,7 +15,7 @@ import pandas as pd
 from src.models.pydantic.signals import PortfolioPosition, VaRResult
 
 # Reference portfolio for a typical dairy processor
-REFERENCE_PORTFOLIO: list[dict] = [
+REFERENCE_PORTFOLIO: list[dict[str, Any]] = [
     {
         "commodity_symbol": "DC",
         "position_type": "long",
